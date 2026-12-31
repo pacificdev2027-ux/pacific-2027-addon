@@ -1,0 +1,12 @@
+<Project>
+  <!-- Where the game and Workshop mods live on this machine. Override on the command line if they move:
+       dotnet build -p:SeaPowerDir=... -p:WorkshopDir=... -->
+  <PropertyGroup>
+    <SeaPowerDir Condition="'$(SeaPowerDir)' == ''">D:\SteamLibrary\steamapps\common\Sea Power</SeaPowerDir>
+    <WorkshopDir Condition="'$(WorkshopDir)' == ''">D:\SteamLibrary\steamapps\workshop\content\1286220</WorkshopDir>
+    <ManagedDir>$(SeaPowerDir)\Sea Power_Data\Managed</ManagedDir>
+    <BepInExCore>$(SeaPowerDir)\BepInEx\core</BepInExCore>
+    <AnchorChainDll>$(WorkshopDir)\3380210757\AnchorChain.dll</AnchorChainDll>
+    <DcmDll>$(WorkshopDir)\3813157776\DynamicCampaignMod.dll</DcmDll>
+  </PropertyGroup>
+</Project>

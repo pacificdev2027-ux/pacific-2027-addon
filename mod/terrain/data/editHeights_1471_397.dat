@@ -1,0 +1,11 @@
+[TerrainEdit]
+FormatVersion=1
+Channel=Heights
+Projection=Equirectangular
+SourceTile=1471,397
+Written=2026-12-29T00:00:00Z
+
+[Entries]
+NumberOfEntries=2
+Entry1=10.395832146828369,114.36667105338228,-2
+Entry2=10.395832146828369,114.37083772011101,-2

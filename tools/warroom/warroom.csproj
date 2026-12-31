@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Draws the war room's pages to pictures without the game: the real page code on a bitmap, with made-up data. dotnet run (folder) -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>12.0</LangVersion><Nullable>disable</Nullable><NoWarn>$(NoWarn);CS0649;CS0169;CS0414;CA1416</NoWarn><RootNamespace>P27</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\WarRoom\WarRoomPages.cs" Link="WarRoomPages.cs" />
+    <Compile Include="..\..\src\WarRoom\TableRow.cs" Link="TableRow.cs" />
+    <Compile Include="..\..\src\WarRoom\News.cs" Link="News.cs" />
+  </ItemGroup>
+</Project>

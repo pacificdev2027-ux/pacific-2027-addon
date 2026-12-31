@@ -1,0 +1,30 @@
+{
+  "_about": "Pacific 2027 fleets for the core's command tree. Every sea region of sea_regions_pacific.json must belong to one fleet per side. navy = an id from commanders/navies.json (portraits, ranks, names).",
+  "fleets": [
+    { "id": "7th_fleet_north", "name": "7th Fleet", "navy": "usn", "side": "blue", "base": "yokosuka", "depot": "yokosuka",
+      "regions": ["japan_pacific", "east_china_sea"] },
+    { "id": "7th_fleet_south", "name": "7th Fleet (South)", "navy": "usn", "side": "blue", "base": "guam", "depot": "guam",
+      "regions": ["philippine_sea", "south_china_sea", "malacca_strait", "indonesian_seas"] },
+    { "id": "3rd_fleet", "name": "3rd Fleet", "navy": "usn", "side": "blue", "base": "pearl_harbor", "depot": "pearl_harbor",
+      "regions": ["north_pacific", "central_pacific", "south_pacific"] },
+    { "id": "jmsdf_sdf", "name": "JMSDF Self Defense Fleet", "navy": "jmsdf", "side": "blue", "base": "kure", "depot": "kure",
+      "regions": ["sea_of_japan", "sea_of_okhotsk"] },
+    { "id": "rok_fleet", "name": "ROK Fleet", "navy": "rokn", "side": "blue", "base": "busan", "depot": "busan",
+      "regions": ["yellow_sea"] },
+    { "id": "roc_fleet", "name": "ROCN Fleet Command", "navy": "rocn", "side": "blue", "base": "tsoying", "depot": "tsoying",
+      "regions": ["taiwan_strait"] },
+    { "id": "philippine_fleet", "name": "Philippine Fleet", "navy": "philippine", "side": "blue", "base": "subic_bay", "depot": "subic_bay",
+      "regions": ["northern_south_china_sea"] },
+    { "id": "australian_fleet", "name": "Australian Fleet", "navy": "ran", "side": "blue", "base": "darwin", "depot": "darwin",
+      "regions": ["coral_tasman", "timor_arafura", "indian_ocean"] },
+
+    { "id": "plan_northern", "name": "PLAN Northern Theater Navy", "navy": "plan", "side": "red", "base": "qingdao", "depot": "qingdao",
+      "regions": ["yellow_sea"] },
+    { "id": "plan_eastern", "name": "PLAN Eastern Theater Navy", "navy": "plan", "side": "red", "base": "shanghai", "depot": "shanghai",
+      "regions": ["east_china_sea", "taiwan_strait", "philippine_sea", "japan_pacific"] },
+    { "id": "plan_southern", "name": "PLAN Southern Theater Navy", "navy": "plan", "side": "red", "base": "zhanjiang", "depot": "zhanjiang",
+      "regions": ["northern_south_china_sea", "south_china_sea", "malacca_strait", "indonesian_seas", "timor_arafura", "coral_tasman", "indian_ocean", "south_pacific"] },
+    { "id": "ru_pacific_fleet", "name": "Russian Pacific Fleet", "navy": "soviet", "side": "red", "base": "vladivostok", "depot": "vladivostok",
+      "regions": ["sea_of_japan", "sea_of_okhotsk", "north_pacific", "central_pacific"] }
+  ]
+}

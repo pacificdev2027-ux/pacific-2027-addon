@@ -1,0 +1,8 @@
+# Pacific 2027 add-on: a newer version of a missile on every station that has the old one, from a year on (src/Staff/NewerMissiles.cs).
+# Aircraft (a name, or a start with *) = old missile, first year, new missile. The first line that fits an aircraft counts. Older campaigns keep the old missile.
+# The US flies the AGM-84N, everybody else the AGM-84L. An aircraft file that several countries share follows its main user: usn_p-3c is Taiwan's here.
+usn_p-3c=usn_agm-84d,2008,agm-84l
+usn_*=usn_agm-84d,2017,usn_agm-84n
+usaf_*=usn_agm-84d,2017,usn_agm-84n
+usmc_*=usn_agm-84d,2017,usn_agm-84n
+*=usn_agm-84d,2008,agm-84l

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline tests of co-op: a change made in one copy of a campaign is put into another. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>12.0</LangVersion>
+    <NoWarn>$(NoWarn);MSB3277;NU1701</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Coop\Shapes.cs" Link="Shapes.cs" />
+    <Compile Include="..\..\src\Coop\StateGraph.cs" Link="StateGraph.cs" />
+    <Compile Include="..\..\src\Coop\CoopSession.cs" Link="CoopSession.cs" />
+    <Compile Include="..\..\src\Coop\Commands.cs" Link="Commands.cs" />
+    <Compile Include="..\..\src\Coop\Purses.cs" Link="Purses.cs" />
+    <Compile Include="..\..\src\Coop\Gates.cs" Link="Gates.cs" />
+    <Compile Include="..\..\src\Coop\OfficerRules.cs" Link="OfficerRules.cs" />
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DynamicCampaignMod" Publicize="true"><HintPath>$(DcmDll)</HintPath></Reference>
+    <Reference Include="Mono.Cecil"><HintPath>$(BepInExCore)\Mono.Cecil.dll</HintPath></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(ManagedDir)\Newtonsoft.Json.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath></Reference>
+    <Reference Include="Unity.Mathematics"><HintPath>$(ManagedDir)\Unity.Mathematics.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

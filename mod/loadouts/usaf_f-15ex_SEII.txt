@@ -1,0 +1,30 @@
+# Pacific 2027 add-on: laid over this aircraft's file by the plugin (src/Staff/OwnLoadouts.cs).
+# The F-15EX mod's own LRASM loadout, which the 2027 fork takes off the list. Three missiles, on the stations of its three JASSM-ERs.
+# The US ordered the LRASM's integration on the F-15E and F-15EX in January 2025.
+# Harpoon: the US jets are not cleared for it, but their Korean, Singaporean and Saudi sisters are. No limited stock.
+Add=AntiShip,AntiShipHarpoon
+
+[WeaponSystem2AntiShip]
+Station3=fork_agm-158c-1|JDAM32
+Station4=
+Station13=fork_agm-158c-1|WW
+Station14=fork_agm-158c-1|WW
+
+[WeaponSystem1AntiShipHarpoon]
+ReadyUpTime=30
+CoolDownTime=60
+SubModelsToHide=TER_Rack_Left,TER_Rack_Right,LAU-88_L,LAU-88_R,AAMT,no_cft
+Fuel=3000
+Station7=dts_aim-120d-3_w|120
+Station8=dts_aim-120d-3_w|120
+Station9=dts_aim-9x
+Station10=dts_aim-9x
+Station15=usaf_tank_610_f-15|WT
+Station26=dts_anaaq-33
+Station27=dts_anaaq-13
+
+[WeaponSystem2AntiShipHarpoon]
+Station3=usn_agm-84d|JDAM32
+Station4=usn_agm-84d|JDAM32
+Station13=usn_agm-84d|WW
+Station14=usn_agm-84d|WW

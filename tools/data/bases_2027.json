@@ -1,0 +1,11 @@
+{
+  "_about": "Corrections to the fork's bases. Kinmen and Matsu are held by Taiwan in 2027 (the fork had them already captured by China).",
+  "overrides": {
+    "kinmen": { "side": "blue", "nation": "RoC", "captured": false },
+    "matsu": { "side": "blue", "nation": "RoC", "captured": false }
+  },
+  "enemyDistractions": [
+    { "side": "red", "kind": "landing", "name": "Kinmen assault", "target": "kinmen", "weekly": true, "from": ["xiamen"] },
+    { "side": "red", "kind": "landing", "name": "Matsu assault", "target": "matsu", "weekly": true, "from": ["fuzhou"] }
+  ]
+}

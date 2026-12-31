@@ -1,0 +1,267 @@
+{
+  "_about": "Pacific 2027 war settings the fork never had. warWill numbers follow Pacific 1985's, with China starting more committed and the coalition less so. enemyLandings put the red AI's big amphibious effort on Taiwan, the Sakishima Islands, Okinawa, northern Luzon and (Russia) Hokkaido: each beach lies in a land war region of data/landwar_2027.json; Penghu (no land cells at the land map's scale) is a port assault on Magong. enemyDistractions keep the small landings on bases (Taichung, Hualien, Yonaguni, Ishigaki, Pratas), feints and demonstrations.",
+  "stars": 3,
+  "seed": "Pacific 2027 add-on",
+  "warWill": {
+    "start": 1000,
+    "starts": {
+      "blue": 620,
+      "red": 880
+    },
+    "keyBase": 50,
+    "majorBase": 20,
+    "minorBase": 6,
+    "keyRetaken": 25,
+    "majorRetaken": 10,
+    "minorRetaken": 3,
+    "carrier": 25,
+    "capitalShip": 8,
+    "warship": 0.5,
+    "nuclearSubmarine": 1,
+    "submarine": 0.5,
+    "aircraftPerPoint": 10,
+    "convoy": 3,
+    "convoyLostShare": 0.5,
+    "operation": 5,
+    "operationHandedFailed": 1,
+    "aiLanding": 15,
+    "lanePerDay": 3,
+    "airliner": 8,
+    "wearinessPerDay": 2,
+    "behindBy": 15,
+    "behindFactor": 1.5,
+    "messageAt": 3,
+    "pressureAt": 100,
+    "talksAt": 25,
+    "termsLead": 10,
+    "offerEveryDays": 3,
+    "switchHours": 12
+  },
+  "enemyLandings": [
+    {
+      "side": "red",
+      "name": "Taoyuan beaches",
+      "beach": {
+        "name": "Taoyuan beaches",
+        "region": "taiwan",
+        "lat": 25.04,
+        "lon": 121.1
+      },
+      "from": [
+        "fuzhou",
+        "zhoushan"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Taichung beaches",
+      "beach": {
+        "name": "Taichung beaches",
+        "region": "taiwan",
+        "lat": 24.22,
+        "lon": 120.5
+      },
+      "from": [
+        "xiamen",
+        "fuzhou"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Tainan beaches",
+      "beach": {
+        "name": "Tainan beaches",
+        "region": "taiwan",
+        "lat": 23.0,
+        "lon": 120.13
+      },
+      "from": [
+        "xiamen",
+        "huangpu"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Penghu (Magong)",
+      "target": "magong",
+      "from": [
+        "xiamen"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Ishigaki",
+      "beach": {
+        "name": "Ishigaki",
+        "region": "sakishima",
+        "lat": 24.35,
+        "lon": 124.15
+      },
+      "from": [
+        "zhoushan",
+        "shanghai"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Miyako",
+      "beach": {
+        "name": "Miyako",
+        "region": "sakishima",
+        "lat": 24.75,
+        "lon": 125.3
+      },
+      "from": [
+        "zhoushan",
+        "shanghai"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Okinawa (Kin Bay)",
+      "beach": {
+        "name": "Okinawa (Kin Bay)",
+        "region": "okinawa",
+        "lat": 26.4,
+        "lon": 127.88
+      },
+      "from": [
+        "zhoushan",
+        "shanghai"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Batanes (Batan Island)",
+      "beach": {
+        "name": "Batanes (Batan Island)",
+        "region": "luzon",
+        "lat": 20.45,
+        "lon": 121.95
+      },
+      "from": [
+        "zhanjiang",
+        "yulin"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Aparri",
+      "beach": {
+        "name": "Aparri",
+        "region": "luzon",
+        "lat": 18.38,
+        "lon": 121.62
+      },
+      "from": [
+        "zhanjiang",
+        "huangpu"
+      ]
+    },
+    {
+      "side": "red",
+      "name": "Ishikari Bay",
+      "beach": {
+        "name": "Ishikari Bay",
+        "region": "hokkaido",
+        "lat": 43.25,
+        "lon": 141.3
+      },
+      "from": [
+        "sovetskaya_gavan",
+        "korsakov"
+      ]
+    }
+  ],
+  "enemyDistractions": [
+    {
+      "side": "red",
+      "kind": "landing",
+      "name": "Taichung coast",
+      "target": "taichung",
+      "weekly": true,
+      "from": [
+        "xiamen",
+        "fuzhou"
+      ]
+    },
+    {
+      "side": "red",
+      "kind": "landing",
+      "name": "Hualien landing",
+      "target": "hualien_port",
+      "weekly": true,
+      "from": [
+        "xiamen",
+        "zhanjiang"
+      ]
+    },
+    {
+      "side": "red",
+      "kind": "landing",
+      "name": "Yonaguni",
+      "target": "yonaguni",
+      "weekly": true,
+      "from": [
+        "zhoushan",
+        "shanghai"
+      ]
+    },
+    {
+      "side": "red",
+      "kind": "landing",
+      "name": "Ishigaki",
+      "target": "ishigaki",
+      "weekly": true,
+      "from": [
+        "zhoushan",
+        "shanghai"
+      ]
+    },
+    {
+      "side": "red",
+      "kind": "landing",
+      "name": "Pratas follow-up",
+      "target": "taiping",
+      "weekly": true,
+      "from": [
+        "zhanjiang",
+        "yulin"
+      ]
+    },
+    {
+      "side": "red",
+      "kind": "feint",
+      "name": "Sea of Japan sortie",
+      "weekly": true,
+      "from": [
+        "vladivostok"
+      ],
+      "target": "maizuru"
+    },
+    {
+      "side": "red",
+      "kind": "feint",
+      "name": "Miyako Strait breakout",
+      "weekly": true,
+      "from": [
+        "shanghai",
+        "zhoushan"
+      ],
+      "target": "naha"
+    },
+    {
+      "side": "red",
+      "kind": "demonstration",
+      "name": "Kuril pressure",
+      "point": [
+        44.0,
+        147.5
+      ],
+      "weekly": true,
+      "from": [
+        "petropavlovsk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Pacific 2027 add-on: laid over this aircraft's file by the plugin (src/Staff/OwnLoadouts.cs).
+# Four Harpoons, as the older Super Hornets carry: no limited stock, for when the JSMs and LRASMs run low.
+Add=AntiShipHarpoon
+
+[WeaponSystem1AntiShipHarpoon]
+ReadyUpTime=20
+CoolDownTime=60
+SubModelsToHide=aam_inner_point,aam_point2,aam_point3_r,aam_point3_l,agm_inner_point,agm_point,f-18_fuletank_Hanging,sead_point,Targeting_Pod,bru-61a_left,bru-61a_right,bru-61a_left_inner,bru-61a_right_inner
+Station1=usn_aim-9x
+Station2=usn_aim-9x
+Station3=usn_aim-120d3
+Station4=usn_aim-120d3
+Station11=usn_aim-120d3
+Station12=usn_aim-120d3
+Station19=usn_agm-84d
+Station20=usn_agm-84d
+Station21=usn_agm-84d
+Station22=usn_agm-84d
+Station29=usn_tank_610_f-18

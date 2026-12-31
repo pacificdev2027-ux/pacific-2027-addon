@@ -1,0 +1,48 @@
+# Pacific 2027 add-on: laid over this aircraft's file by the plugin (src/Staff/OwnLoadouts.cs).
+# Two LRASMs on the wing pylons: the US ordered the missile's integration on the F-15E and F-15EX in January 2025.
+# Harpoon: the US jets are not cleared for it, but their Korean, Singaporean and Saudi sisters are. No limited stock.
+Add=AntiShip,AntiShipHarpoon
+
+[WeaponSystem1]
+LRASMPositions=0,-0.0015,0
+
+[WeaponSystem1AntiShip]
+ReadyUpTime=30
+CoolDownTime=60
+SubModelsToHide=TER_Rack_Left,TER_Rack_Right,LAU-88_L,LAU-88_R
+Station1=dts_aim-120d-3_w|120
+Station2=dts_aim-120d-3_w|120
+Station5=dts_aim-9x
+Station6=dts_aim-9x
+Station11=usaf_tank_610_f-15|WT
+Station12=fork_agm-158c-1|LRASM
+Station13=fork_agm-158c-1|LRASM
+Station22=dts_anaaq-14
+Station23=dts_anaaq-13
+
+[WeaponSystem1AntiShipHarpoon]
+ReadyUpTime=30
+CoolDownTime=60
+SubModelsToHide=TER_Rack_Left,TER_Rack_Right,LAU-88_L,LAU-88_R
+Station1=dts_aim-120d-3_w|120
+Station2=dts_aim-120d-3_w|120
+Station5=dts_aim-9x
+Station6=dts_aim-9x
+Station7=dts_aim-120d-3|120
+Station8=dts_aim-120d-3|120
+Station9=dts_aim-120d-3|120-B
+Station10=dts_aim-120d-3|120-B
+Station11=usaf_tank_610_f-15|WT
+Station12=usn_agm-84d|LRASM
+Station13=usn_agm-84d|LRASM
+Station22=dts_anaaq-14
+Station23=dts_anaaq-13
+
+# The LongShot loadout of Pacific 2027 Extras, with the newer AMRAAM.
+[WeaponSystem1AirToAirStandoff]
+Station1=dts_aim-120d-3_w|120
+Station2=dts_aim-120d-3_w|120
+Station7=dts_aim-120d-3|120
+Station8=dts_aim-120d-3|120
+Station9=dts_aim-120d-3|120-B
+Station10=dts_aim-120d-3|120-B

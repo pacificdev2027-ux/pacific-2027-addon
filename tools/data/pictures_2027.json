@@ -1,0 +1,25 @@
+{
+  "_about": "Written by tools/find_pictures.py: picture substitutes for units no enabled mod gives a ui/profiles picture; merged into campaign.json unitImages by convert_campaign.py.",
+  "unitImages": {
+    "fork_rkr_nakhimov": "profile:wp_rkr_admiral_nakhimov_refit",
+    "fork_ss_kilo_636m": "profile:wp_ss_improved_kilo",
+    "fr_mq-9a": "profile:usaf_mq-9a",
+    "plaaf_kj-500a": "profile:plan_kj500a",
+    "planaf_j-15": "profile:plan_j-15dt",
+    "planaf_z-20j": "profile:plan_z-20f",
+    "rok_f15k": "profile:usaf_f-15e_se",
+    "rok_f35a": "profile:raaf_f-35a",
+    "rok_f5e": "profile:usaf_f-5e",
+    "rok_fa50": "profile:rok_f-50_ph",
+    "rok_kf16": "profile:usaf_f-16cm-bl52d",
+    "rok_kf21": "profile:usaf_f-22_s6",
+    "rok_p-3c": "profile:usn_p-3c",
+    "usaf_b-2_spirit": "profile:b-2_spirit",
+    "usmc_mv-22b": "profile:jgsdf_mv-22b",
+    "usn_cg_bunker_hill_vls_2024_late": "profile:usn_cg_bunker_hill_vls_2024",
+    "usn_cvn_ford": "profile:usn_cvn_gerald_r_ford",
+    "usn_mh-60s": "profile:ran_mh-60r",
+    "usn_ssn_los_angeles_flt3_2026": "profile:usn_ssn_los_angeles_flt3_90",
+    "wp_su-30mkk": "profile:wp_su_30mkk"
+  }
+}

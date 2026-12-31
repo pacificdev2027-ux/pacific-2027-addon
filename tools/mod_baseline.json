@@ -1,0 +1,10 @@
+{
+  "Dynamic Campaign Mod": {
+    "sha256": "a2c4bec8718f9b41520f5915a864056077cb72b5340296e73ae78cffe2b739ce",
+    "code": "decomp/dcm-1.0.7"
+  },
+  "Sea Power": {
+    "sha256": "5e9d1a19fb48fefdc1647eeab028021085dc3f34d6151591ec2c6865503a8b44",
+    "code": "decomp/game"
+  }
+}

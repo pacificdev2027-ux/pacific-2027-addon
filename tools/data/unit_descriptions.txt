@@ -1,0 +1,349 @@
+# Descriptions for units whose own mod (or the game) has none. "ids | text"; "@id | Type=... | Default=..." names a unit that has no name either.
+# tools/unit_descriptions.py turns this into mod/language_en/unit_descriptions_*.ini. General history and role only, no performance figures.
+[aircraft]
+@plan_ka-28_pg | Type=ASW Helicopter | Default=Ka-28 (plane guard),Ka-28
+@fr_sa-321g | Type=Heavy Helicopter | Default=SA-321G Super Frelon,Super Frelon
+@usaf_f-16c_blk40 | Type=Fighter | Default=F-16C Block 40,F-16C
+plan_ka-28_pg | A Ka-28 flying from a Chinese carrier. The Ka-28 is the export version of the Soviet Ka-27, a compact helicopter with two counter-rotating rotors, bought by China from Russia in the late 1990s to hunt submarines.
+plaaf_kj2000 | China's first large airborne early warning aircraft: a fixed radar dome on a Russian-built Il-76 airframe, in service from the mid-2000s. Only a handful were built because few airframes were available. It directs fighters and watches the sky far from the coast, so it is worth guarding well.
+rok_f15k | South Korea's version of the F-15E Strike Eagle, delivered from 2005. A two-seat, twin-engined fighter-bomber that carries a large load of air-to-air, land attack and anti-ship weapons. It is the heavy striker of the Korean air force.
+rok_f35a | South Korea's F-35A, the land-based version of the Lightning II, in service since 2019. A single-seat stealth fighter that finds targets with its own sensors and shares them with the rest of the force.
+rok_f4e | South Korea's F-4E Phantom II, a large two-seat fighter-bomber of the 1960s. Korea flew it from the 1970s until the last ones retired in 2024.
+rok_f5e | The F-5E Tiger II, a small and simple day fighter that South Korea bought and also built under licence. Cheap to run and quick to turn, but old, with a small radar and a light weapon load.
+rok_fa50 | A light combat aircraft made by Korea Aerospace Industries from the T-50 supersonic trainer. It takes over simpler missions from the old F-5s and has sold well abroad.
+rok_kf16 | The F-16C/D built under licence in South Korea from the 1990s, and the most numerous fighter of its air force. A single-engined all-rounder for air defence and strikes, since modernised with a new radar.
+rok_kf21 | The KF-21 Boramae, South Korea's own twin-engined fighter. It first flew in 2022 and is meant to replace the last F-4s and F-5s. Its shape lowers its radar signature, but its weapons hang outside.
+rok_p-3c | South Korea's P-3C Orion, a four-engined patrol aircraft that searches for submarines with sonobuoys and attacks them with torpedoes. It can also carry anti-ship missiles.
+be_nh90 | The Belgian NH90, a medium helicopter designed together by France, Germany, Italy and the Netherlands. The naval version hunts submarines and flies search and rescue.
+de_nh90, ger_nh90 | The German naval NH90, a medium European helicopter that replaces older types for sea transport, search and rescue, and work from frigates.
+ger_nh90_tth | The German army's NH90 TTH, the troop transport version of the medium European helicopter, with a rear ramp and room for a squad and its equipment.
+fi_nh90_tth | The Finnish NH90 TTH, the troop transport version of the medium European helicopter. Finland uses it for army transport and for search and rescue.
+fr_nh90 | The French Navy's NH90 Caiman. It flies from frigates to hunt submarines with dipping sonar and torpedoes, and to watch the surface around the ship.
+fr_nh90_tth | The French Army's NH90 TTH Caiman, a medium transport helicopter with a rear ramp that carries troops and equipment.
+fr_nh90_tth_special_forces | The NH90 TTH as flown for the French special forces: a medium transport helicopter fitted for low flying at night.
+gre_nh90_tth | The Greek army's NH90 TTH, the troop transport version of the medium European helicopter.
+it_nh90_tth | The Italian army's NH90 transport, called UH-90 in Italy. It carries troops and equipment and has a rear ramp.
+ita_sh90 | The Italian Navy's NH90, called SH-90. It works from frigates and destroyers against submarines and surface ships.
+nl_nh90 | The Dutch NH90, flown from frigates against submarines and for surface watch, and also used for coast guard and rescue work.
+nl_nh90_tth | The Dutch transport version of the NH90, which carries marines and cargo ashore from the amphibious ships.
+sp_nh90_tth | The Spanish NH90, called HT-29 Caiman: a medium transport helicopter for troops and equipment.
+sp_nh90_mspt | The Spanish Navy's transport version of the NH90 (MSPT), which carries marines from the amphibious ships.
+civ_e100 | A light twin-engined propeller aircraft of the general aviation kind. Civilian and unarmed: identify before you shoot.
+fr_camcopters | The Schiebel Camcopter S-100, a small uncrewed helicopter that the French Navy flies from its ships to look over the horizon.
+fr_vsr700 | The Airbus VSR700, an uncrewed helicopter based on a light civil one. The French Navy wants it on its frigates to extend what the ship can see.
+fr_rafale_b_l_nuclear | A two-seat Rafale B of France's airborne nuclear force. The Rafale is a twin-engined multirole fighter; these squadrons train for the deterrent mission.
+fr_sa-321g | The Super Frelon, a large three-engined French naval helicopter of the 1960s. It covered the ballistic missile submarines leaving Brest, and later flew transport and rescue missions until 2010.
+fr_sa_342_gazelle | A light French helicopter with a shrouded tail rotor, used for scouting and for attacks on armour with guided missiles.
+fr_sa_342_gazelle_special_forces | The light Gazelle helicopter as flown for the French special forces, for scouting and fire support.
+jmsdf_f_4ej2 | A Phantom II in its Japanese modernised form, the F-4EJ Kai: a two-seat fighter-bomber with a newer radar and anti-ship missiles. Japan retired its last Phantoms in 2021.
+jmsdf_kv_107ii_4, jmsdf_kv_107iia_3 | The KV-107, a tandem-rotor helicopter built by Kawasaki under licence from Boeing Vertol, closely related to the US CH-46. Japan used it for transport, rescue and minesweeping.
+plaaf_j1f | A fictional Chinese fighter. It never flew in reality.
+plaaf_j5 | The J-5, China's copy of the MiG-17, a small swept-wing jet of the 1950s. Slow and simple by any later standard, but nimble and cheap.
+plaaf_j7 | The J-7G, a late version of China's MiG-21 family with a new wing and radar. A light, short-legged fighter that stayed in service into the 2020s.
+plan_j7k | A naval take on China's J-7, the Chinese MiG-21. A light, short-legged fighter.
+plaaf_j8j | A version of the J-8, a large twin-engined Chinese interceptor built to climb fast and meet bombers high up. It is less at home in a turning fight.
+plaaf_jh2m | A fictional fighter-bomber: this version never served in reality. It attacks ships and land targets.
+plaaf_jh_6, plaaf_jh_6a | A fighter-bomber version of the J-6, China's MiG-19. A twin-engined jet of the 1950s pressed into the strike role.
+plan_j9 | The J-9 was a Chinese fighter project of the 1960s and 70s that was cancelled before a prototype flew. Here it reached service.
+plaaf_kj100a, plaaf_kj100b, plan_kj1000 | A Chinese airborne early warning aircraft that does not exist under this name in reality. It carries a large radar to watch the air and direct fighters.
+plan_kj500a | The KJ-500A, a Chinese early warning aircraft on the four-engined Y-9 airframe with a fixed radar dome. The A model can refuel in flight. It is the backbone of China's airborne radar fleet.
+plan_kj600 | The KJ-600, China's first carrier-based airborne early warning aircraft, much like the American E-2. It needs a catapult, so it flies from the Fujian and not from the older ski-jump carriers.
+plan_kq100 | A Chinese maritime patrol aircraft that searches for submarines and ships.
+usaf_f-16c_blk40 | The F-16C Block 40, the version of the Fighting Falcon built for precision attack at night. A single-engined all-rounder for air combat and strikes.
+usaf_mc-130j_rd | The MC-130J Commando II, the US Air Force's special operations Hercules. It flies low at night to drop or land troops and to refuel helicopters.
+usn_p-3d | A further development of the P-3 Orion that was not built under this name. A four-engined patrol aircraft that hunts submarines with sonobuoys and torpedoes.
+wp_a_50 | The A-50, a Soviet and Russian early warning aircraft with a rotating radar dome on the Il-76 airframe. It watches the air and directs fighters. Few exist, so each loss hurts.
+wp_a_50u | The modernised A-50, with newer electronics and better working conditions for its crew. A radar aircraft on the Il-76 airframe that directs fighters.
+wp_il_76md | A four-engined Russian heavy transport, made to land on rough airfields with troops, vehicles or cargo. The same airframe carries the A-50 radar aircraft and the Il-78 tanker.
+wp_su_30m, wp_su_30mkk | A two-seat, twin-engined multirole version of the Su-27 family. The MKK was built for China from 2000, with air-to-air, land attack and anti-radar weapons.
+wp_su_30sm | Russia's two-seat Su-30SM, with thrust vectoring engines and canards. It flies air combat and strike missions for the air force and naval aviation.
+wp_su_35s | The Su-35S, the most developed fighter of the Su-27 family: single seat, thrust vectoring engines and a large radar. Russia uses it mainly to win control of the air.
+[biologic]
+bio_blue_whale | The largest animal that has ever lived. It swims alone or in pairs, and its deep calls carry very far. Sonar crews hear it and may take it for something else. Do not shoot.
+bio_fin_whale | The second largest whale, long and fast. Its low, regular pulses once puzzled the navies that first heard them. Do not shoot.
+bio_humpback_whale | Known for its leaps and its long, changing songs, which fill a sonar with sound. Do not shoot.
+bio_dolphin | A pod of dolphins. Fast, playful and noisy with clicks and whistles, they often ride a ship's bow wave.
+bio_fish_school | A dense school of fish. It can return an active sonar echo that looks like a contact.
+bio_orca | A pod of orcas, the largest of the dolphins. They hunt together and talk in calls of their own.
+bio_sperm_whale | A deep-diving toothed whale that hunts squid. Its loud, regular clicks are easy to hear on sonar.
+[land_units]
+airfield_small_1, nato_small_airbase, wp_airbase_3, china_small_airbase | A small airfield with a runway, some shelters and little else. It can base a few squadrons. Hit its runway and hangars to stop flights for a while.
+nato_very_small_airbase, flk_san_carlos_fob | A forward strip with just enough to operate a few aircraft or helicopters. Easy to put out of action.
+airfield_a-10, airfield_us_large, usa_airbase, usa_airbase_6thgen | A US-style air base with a long runway, aprons, fuel, hangars and shelters. It launches, arms and refuels aircraft as long as its runway and facilities last.
+china_large_airbase, china_large_airbase_6thgen | A large Chinese air base with a long runway, aprons, hangars and shelters. Fighters, bombers and support aircraft fly from here.
+iaf_small_base | A small Israeli air base with a runway and shelters for a few squadrons.
+raaf_small_base, raaf_small_base_late | A small base of the Royal Australian Air Force, with a runway and room for a few squadrons.
+ran_small_base, ran_small_base_late | A small naval air station of the Royal Australian Navy.
+flk_goose_green | The grass airstrip at Goose Green in the Falkland Islands. Argentina flew light attack aircraft from it in 1982, and the first big land battle of that war was fought around it.
+flk_pebble_island | A grass airstrip in the Falkland Islands that Argentina used in 1982. The British SAS raided it at night and destroyed the aircraft parked there.
+is_airbase_keflavik | Keflavik in south-west Iceland, for decades the main NATO base in the middle of the North Atlantic. Fighters, patrol and radar aircraft watched the gap between Greenland, Iceland and the UK from here.
+is_airbase_reykjavik | The airfield of Iceland's capital, close to the city centre. It can serve as a spare for Keflavik.
+is_airbase_akureyri | An airfield at the head of a fjord in the north of Iceland.
+is_airbase_isafjordur | A short airfield in the narrow fjords of north-west Iceland, difficult to approach.
+wp_airbase_1 | Olenya on the Kola Peninsula, a bomber base of the Soviet and Russian long-range and naval aviation, close to the Northern Fleet's ports.
+wp_airbase_2 | Pechora, an air base in the north of Russia that covers the Arctic approaches.
+wp_airbase_4 | A large Soviet-built air base with a long runway, aprons and shelters for bombers and fighters.
+wp_airbase_5 | Amari in Estonia, a Soviet naval aviation base in the Cold War, and since then an air base of Estonia and its NATO allies.
+wp_large_pvo_airbase | A large base of the Soviet air defence forces (PVO). Its interceptors rise to meet bombers and reconnaissance aircraft.
+all_sosus | A shore station of the Sound Surveillance System: long lines of hydrophones on the seabed that listen for submarines far out at sea. It tells patrol aircraft and ships where to look.
+adf_bofors, nv_bofors | The Bofors 40 mm gun, a Swedish design of the 1930s used all over the world. It protects small areas against low-flying aircraft.
+nato_aaa_kcb | A light anti-aircraft gun on a towed mount that defends airfields and other small areas against low flyers.
+uk_emplacement_m2hb | A dug-in M2 heavy machine gun, the American .50 calibre weapon used since the 1930s. Dangerous to helicopters, boats and light vehicles that come close.
+brd_mbt_leo2a4 | The Leopard 2A4, the most built version of the German main battle tank of the 1980s. Many armies still use it.
+brd_spaa_gepard, brd_spaa_gepard1a2 | The Gepard, a German anti-aircraft tank with two 35 mm guns and its own radars on a Leopard 1 hull. It protects moving troops, and proved good against drones in Ukraine.
+brd_spaa_flarakpz_1 | The German Roland, a short-range anti-aircraft missile launcher on a tracked vehicle, designed with France. It protects troops and airfields against low flyers.
+fr_sam_roland_launcher | A Roland launcher, a short-range Franco-German anti-aircraft missile system for the defence of troops and airfields.
+china_hq15_launcher | A Chinese launcher for the S-300 family of long-range anti-aircraft missiles bought from Russia, known in China as HQ-15. It needs its radar to fire.
+china_hq15_radar | The fire-control radar of an HQ-15 battery. Destroy it and the launchers are blind.
+pla_sam_site_hq_15 | A battery of HQ-15, the Chinese name for the Russian S-300PMU-1: a radar with several launchers. It covers a wide area, so expect losses inside it.
+china_yj12_launcher, pla_yj-12_tel | A coastal launcher for the YJ-12, a supersonic Chinese anti-ship missile. It drives to a prepared spot, fires and moves away. It relies on other units to find ships beyond the horizon.
+china_yj83_launcher | A coastal launcher for the YJ-83, the standard Chinese anti-ship missile of the 2000s, also carried by many ships and aircraft.
+pla_yj-62_tel | A coastal launcher for the YJ-62, a large subsonic Chinese anti-ship missile that also arms the early Type 052C destroyers. It guards straits and ports.
+civ_comm_buildings | A civilian communications site with offices and antennas. Not a military target.
+civ_radiostation | A civilian radio station with its mast. Not a military target.
+nato_ewr_station, nato_large_ewr_station | A fixed early warning radar station with its buildings. It sees aircraft coming long before they reach the coast.
+nato_fps-20_radar | The AN/FPS-20, an American search radar of the 1950s. It finds distance and bearing, and works with a height finder.
+nato_fps-6_radar | The AN/FPS-6, an American height-finding radar with a nodding antenna. It works together with a search radar.
+nato_radar | A radar site that watches the air for its side and warns of approaching aircraft.
+nato_tps-27_radar | A transportable American air search radar. It feeds warning and tracks to the forces around it.
+us_cobra_dane_ewr | COBRA DANE, a very large fixed radar on Shemya in the Aleutian Islands. Built in the 1970s to watch Soviet missile tests, it also tracks objects in space.
+fr_sam_site_samp-t_small, fr_sam_site_samp-t_ng_small | A SAMP/T battery, the Franco-Italian system with Aster 30 missiles: a radar and launchers on trucks. It defends an area against aircraft, cruise missiles and some ballistic missiles. The NG version has a new radar.
+fr_samp-t_tel, fr_samp-t_ng_tel | A launcher truck of the Franco-Italian SAMP/T system, with eight Aster 30 missiles fired vertically. It needs the battery's radar.
+fr_samp-t_radar | The Arabel radar of a French SAMP/T battery. It finds targets and guides the Aster missiles, so the launchers depend on it.
+fr_vl-mica_tel | A truck that fires the MICA air-to-air missile vertically from the ground. It protects a base or port at shorter distances.
+idf_aaa_machbet | The Machbet, an Israeli upgrade of the American M163: a rotary gun on a tracked carrier with Stinger missiles added.
+iqa_mbt_t-55_70 | An Iraqi T-55, the Soviet tank of the 1950s that was built in larger numbers than almost any other. Outdated, but still dangerous to anything lighter.
+it_spaa_otomatic | An Italian anti-aircraft tank with a rapid-firing 76 mm naval gun. It was shown in the 1980s but never ordered.
+it_spaa_sidam_25 | An Italian anti-aircraft vehicle: four 25 mm guns on an M113 carrier, aimed by sight and without a search radar.
+jsdf_sam_type81 | The Type 81, a Japanese short-range anti-aircraft missile on a truck, in service since the 1980s. It protects bases, ports and troops.
+ko_mbt_k2 | The K2 Black Panther, South Korea's newest main battle tank, with a 120 mm gun and an automatic loader. Poland buys it too.
+nv_130mm_coastal_artillery | A coastal battery of Soviet B-13 130 mm naval guns. It fires on ships that come close to the shore.
+nv_headquarters | An army headquarters with its buildings and tents. Destroying it disrupts the forces it commands.
+nv_mlrs_grad_emplacement | Dug-in launchers for Grad rockets. They cover an area with fire, but not precisely.
+nv_pt_boats_docks, nv_pt_boats_docks_small | A base for patrol and torpedo boats, with piers and stores.
+ran_pt_boats_docks, ran_pt_boats_docks_small | A patrol boat base of the Royal Australian Navy, with piers and stores.
+nv_s-60 | The S-60, a Soviet 57 mm anti-aircraft gun. In batteries with a radar it was a serious threat over Vietnam.
+nv_watchtower | An observation post that reports ships and aircraft by eye.
+oil_terminal_1, oil_terminal_2, oil_terminal_3 | An oil terminal, where tankers load and unload. Losing it hurts the supply of fuel.
+tgt_fueltanks_large, tgt_fueltanks_large_brown | A large fuel depot. It burns well and is costly to lose.
+tgt_fueltanks_medium, tgt_fueltanks_medium_sandy | A medium-sized fuel depot with several tanks.
+tgt_fueltanks_small, tgt_fueltanks_small_brown | A small fuel depot with a few tanks.
+tgt_industry_buildings_1, tgt_industry_buildings_2, tgt_industry_buildings_2_brown, tgt_industry_buildings_3, tgt_industry_buildings_4 | A group of factory buildings. A soft, undefended target unless air defences stand nearby.
+tgt_refinery_small, tgt_refinery_small_2, tgt_refinery_small_3 | A small oil refinery with its pipes and tanks. It makes the fuel that ships and aircraft need.
+warehouses_1, warehouses_2, warehouses_3 | Warehouses with supplies. A soft, undefended target unless air defences stand nearby.
+pla_9k331, wp_9k331 | The Tor-M1, a Russian short-range missile system with its radar and missiles on one tracked vehicle. It shoots down aircraft, helicopters and the missiles and bombs they drop. China bought it as well.
+wp_9k332 | The Tor-M2, the modernised form of the Russian Tor: radar and missiles on one vehicle. It protects larger systems and troops against aircraft, drones and guided weapons.
+pla_apc_zbl-08 | The ZBL-08, a Chinese eight-wheeled armoured carrier. It moves infantry quickly by road and is the basis of a large family of vehicles.
+pla_cj-10_tel | A truck launcher for the CJ-10, a Chinese land attack cruise missile. It threatens bases, ports and command posts far from the front.
+pla_cj-100_tel | A truck launcher for the CJ-100, a fast Chinese land attack cruise missile first shown in 2019. It threatens bases and command posts.
+pla_df-10a_tel | A truck launcher for the DF-10A, a Chinese land attack cruise missile of the Rocket Force. It strikes fixed targets such as airfields and depots.
+pla_df-15_tel | A mobile launcher for the DF-15, a short-range Chinese ballistic missile. Large numbers face Taiwan.
+pla_df-21c_tel | A mobile launcher for the DF-21C, a Chinese medium-range ballistic missile with a conventional warhead for fixed targets such as air bases.
+pla_df-21d_tel | A mobile launcher for the DF-21D, a Chinese ballistic missile made to hit large ships, often called the carrier killer. It depends on other sensors to find and follow the ship.
+pla_df-26b_tel | A mobile launcher for the DF-26B, a Chinese intermediate-range ballistic missile for land targets and large ships. It puts bases such as Guam under threat, but needs others to find moving targets.
+pla_h-200a_radar | The H-200 fire-control radar that guides the missiles of an HQ-12 type battery. Without it the launchers cannot fire.
+pla_ht-233_radar | The HT-233, the large fire-control radar of the HQ-9 system. It tracks targets and guides the missiles: the most valuable part of the battery.
+pla_hq-16_fcr | The fire-control radar of an HQ-16 battery. Its launchers depend on it.
+pla_slc-14_radar | A Chinese radar that tracks targets for missile defence interceptors.
+pla_ylc-18_radar | The YLC-18, a mobile Chinese radar made to see low-flying aircraft and cruise missiles.
+pla_ylc-xx_radar | A Chinese long-range early warning radar. It finds aircraft early and passes them to the air defence.
+pla_lcq-776_radar, pla_llq-305_radar, pla_llq-780_radar | A mobile Chinese search radar. It finds targets for the air defence batteries around it.
+pla_llq-120_radar | A mobile Chinese search radar that watches low altitudes, where cruise missiles and helicopters come in.
+pla_hq-64_search_radar | The search radar of an HQ-6A battery, a Chinese system for the close defence of bases.
+pla_hq-7b_radar | The search radar of an HQ-7B battery. It finds low flyers and passes them to the launchers.
+pla_hq-11_tel | A launcher of the HQ-11, a Chinese system that guards bases and long-range batteries against cruise missiles and guided bombs.
+pla_sam_site_hq-11_small | An HQ-11 battery: a Chinese system for the close protection of bases and larger missile sites against cruise missiles and guided bombs.
+pla_hq-16a_tel, pla_hq-16b_tel | A launcher of the HQ-16, a Chinese medium-range anti-aircraft missile developed with Russian help from the Buk. The B version reaches farther than the A. It needs the battery's radar.
+pla_sam_site_hq-16a, pla_sam_site_hq-16b | An HQ-16 battery: radar and launchers of the Chinese army's standard medium-range anti-aircraft missile. The B version reaches farther than the A.
+pla_hq-17_tel, pla_hq-17a | China's own version of the Russian Tor: a radar and short-range missiles on one vehicle, tracked for the HQ-17 and wheeled for the HQ-17A. It moves with the troops and protects them.
+pla_hq-19_tel | A launcher of the HQ-19, a Chinese missile defence system. It is made to stop ballistic missiles, not aircraft.
+pla_sam_site_hq-19 | An HQ-19 battery, China's defence against ballistic missiles, comparable in purpose to the American THAAD.
+pla_hq-22a_tel | A launcher of the HQ-22A, a Chinese long-range anti-aircraft missile that replaces the old HQ-2. It needs the battery's radar.
+pla_sam_site_hq-22a | An HQ-22A battery: a radar and launchers with long-range missiles, cheaper than the HQ-9 and built in numbers to replace old sites.
+pla_hq-64_tel | A launcher of the HQ-6 family, a Chinese short-range missile derived from the Italian Aspide. It protects bases.
+pla_sam_site_hq-6_small | An HQ-6 battery that defends a base at close range against aircraft and cruise missiles.
+pla_hq-7b_tel | A launcher of the HQ-7B, China's development of the French Crotale: a short-range missile for the defence of bases and troops.
+pla_sam_site_hq-7b_small | An HQ-7 battery: a search radar and launchers for close defence, based on the French Crotale.
+pla_hq-9_tel, pla_hq-9b_tel, pla_hq-9c_tel | A launcher of the HQ-9 family, China's main long-range anti-aircraft missile. Later versions reach farther or carry more missiles. It needs the battery's radar.
+pla_sam_site_hq-9, pla_sam_site_hq-9_morden | An HQ-9 battery: a large radar and launchers with China's main long-range anti-aircraft missile. It covers a wide area, so take out its radar first or stay clear.
+pla_ifv_zbd-04a | The ZBD-04A, a tracked Chinese infantry fighting vehicle. It carries a squad and supports it with a 100 mm gun and a 30 mm cannon.
+pla_ld-2000 | A Chinese naval close-in gun on a truck. It is the last line of defence for a base against cruise missiles.
+pla_ld-3000 | A newer Chinese close-in gun system on a truck, for the last defence of a base against missiles and drones.
+pla_mbt_ztz-96 | The ZTZ-96, the most numerous modern tank of the Chinese army, with a 125 mm gun and an automatic loader.
+pla_mbt_ztz-99a | The ZTZ-99A, China's best and heaviest main battle tank. It goes to the first-line brigades.
+pla_spa_plz-83 | The Type 83, a Chinese tracked howitzer of 152 mm from the 1980s. It supports troops from behind the line.
+pla_spaa_pgz-04a | The PGZ-04A, a Chinese anti-aircraft vehicle with four 25 mm guns and small missiles. It protects armoured units on the move.
+pla_spaa_pgz-95 | The PGZ-95, a Chinese tracked vehicle with four 25 mm guns and small missiles, for the defence of moving troops.
+pla_spaa_pgz-09 | The PGZ-09, a Chinese anti-aircraft tank with two 35 mm guns and its own radar, much like the German Gepard.
+pla_td_hj-10_zbd-04a | A tracked Chinese vehicle that fires the HJ-10, a guided missile against tanks and other targets beyond the crew's sight.
+pla_td_ptz-89 | The PTZ-89, a Chinese tank destroyer with a long 120 mm gun. Built in small numbers and since retired.
+pla_td_ztl-11 | The ZTL-11, an eight-wheeled Chinese assault gun with a 105 mm gun. Fast by road and used by the marines too, but thinly armoured.
+raf_rapier_launcher | The Rapier, a British short-range anti-aircraft missile that defended airfields and troops, among them the landing in the Falklands in 1982.
+ru_spaa_mt-lb_sosna | The Sosna, a Russian short-range missile system on a tracked carrier. It aims with cameras and a laser instead of radar, so it gives no radar warning.
+swe_spaa_ito_90m | The ITO 90M, the Finnish name for the French Crotale NG on an armoured vehicle: radar and short-range missiles together.
+uk_mbt_fv4030_4 | The Challenger 1, a heavily armoured British main battle tank of the 1980s. It fought in the Gulf War in 1991 and gave way to the Challenger 2.
+usa_aaa_m42 | The M42 Duster, an American tracked vehicle of the 1950s with two 40 mm guns. Made against aircraft, it was mostly used against ground targets in Vietnam.
+usa_an_mpq-53_radar, usa_mim_104_radar_53 | The AN/MPQ-53, the flat radar of the earlier Patriot batteries. It searches, tracks and guides the missiles alone, facing one direction. Losing it silences the battery.
+usa_an_mpq-65_radar, usa_mim_104_radar_65, usa_mim_104_radar_65a | The AN/MPQ-65, the improved radar of the later Patriot batteries. It searches, tracks and guides the missiles alone, facing one direction. Losing it silences the battery.
+usa_apc_aav7 | The AAV-7A1, the US Marines' amphibious tractor since the 1970s. It swims from the ships to the beach with a reinforced squad and drives on inland.
+usa_car_hemtt | The HEMTT, a heavy American eight-wheeled truck for fuel, ammunition and equipment. Unarmed.
+usa_car_hmmwv | The Humvee, the American army's light all-purpose vehicle since the 1980s. Unarmed in this form.
+usa_car_hmmwv_m2 | A Humvee with an M2 heavy machine gun, for patrols and light fire support.
+usa_car_hmmwv_tow | A Humvee with a TOW launcher, a wire-guided anti-tank missile. It hits hard, but its crew is lightly protected.
+usa_car_m923 | The M923, an American five-ton truck that carries troops and supplies. Unarmed.
+usa_harpoon_launcher | A coastal battery with Harpoon anti-ship missiles of the L version. It fires from the shore at ships that others have found.
+usa_harpoon_launcher_rgm84d, usa_harpoon_launcher_rgm84c | A coastal battery with older Harpoon anti-ship missiles. It fires from the shore at ships that others have found.
+usa_ifv_bradley | The M2 Bradley, the American infantry fighting vehicle since the 1980s, with a 25 mm cannon and TOW missiles. It carries a squad and fights beside the Abrams.
+usa_mbt_abrams | The M1 Abrams, the American main battle tank since 1980, driven by a gas turbine and strongly armoured at the front.
+usa_mbt_m1a1hc | The M1A1HC, an Abrams with a 120 mm gun and heavier armour, used by the US Army and Marines in the 1990s.
+usa_mbt_m60 | The M60, the main American tank from 1960 until the Abrams. Many countries used it for decades, Taiwan among them.
+usa_mim-23_fcr | The illuminating radar of a Hawk battery. It lights up the target for the missile, so the launchers need it.
+usa_mim-23_launcher | A Hawk launcher with three missiles, an American medium-range system from 1960 that was improved for decades. It needs the battery's radars.
+usa_mim-23_radar | The low-altitude search radar of a Hawk battery. It finds aircraft that try to come in below other radars.
+usa_mlrs_m270 | The M270, a tracked American rocket launcher with twelve rockets or two ATACMS missiles. It fires and drives off before the answer comes.
+usa_mlrs_m270a2 | The M270A2, the rebuilt form of the American tracked rocket launcher, with a new cab and fire control. It takes guided rockets and the newest long-range missiles.
+usa_pac-1_launcher, usa_mim_104a_tel, usa_mim_104b_tel | An early Patriot launcher with four missiles, made against aircraft. The PAC-1 change of the 1980s let it try for ballistic missiles too. It needs the battery's radar.
+usa_pac-2_1990_launcher, usa_pac-2_2000_launcher, usa_mim_104c_tel, usa_mim_104d_gem_tel, usa_mim_104e_gem_c_tel, usa_mim_104e_gem_t_tel | A Patriot launcher with four PAC-2 missiles. They explode near the target and work against aircraft, cruise missiles and some ballistic missiles. Later versions have better fuzes and seekers. It needs the battery's radar.
+usa_pac-3_launcher, usa_mim_104f_cri_tel, usa_mim_104f_mse_tel | A Patriot launcher with PAC-3 missiles. They are smaller, so more fit on a launcher, and they hit the target directly, which suits them against ballistic missiles. It needs the battery's radar.
+usa_sam_site_pac-1_small | A Patriot battery of the 1980s with PAC-1 missiles: one radar and several launchers that defend an area against aircraft.
+usa_sam_site_pac-2_small | A Patriot battery with PAC-2 missiles: one radar and several launchers against aircraft, cruise missiles and some ballistic missiles. The radar faces one direction.
+usa_sam_site_pac-3_small | A Patriot battery with PAC-3 missiles: one radar and several launchers. It is the main defence of bases against ballistic missiles, and it also stops aircraft and cruise missiles. The radar faces one direction.
+usa_radar_tps-43 | The AN/TPS-43, a transportable American air search radar that finds distance, bearing and height. It feeds the air defence around it.
+usa_radar_tps-63 | The AN/TPS-63, a transportable American radar of the Marines for lower altitudes. It fills the gaps of larger radars.
+usa_sam_site_nike_hercules | A Nike Hercules site, the big American anti-aircraft missile of the late 1950s, made against high-flying bombers. South Korea and Taiwan kept it for a long time.
+usa_slm_tads_hmmwv | A Sentinel radar on a Humvee. It finds low flyers for the SLAMRAAM launchers of its group.
+usa_slm_tel_hmmwv | A Humvee that fires AMRAAM and Sidewinder air-to-air missiles from the ground (SLAMRAAM). The US Army cancelled the programme in 2011. It works with a radar vehicle.
+usa_spa_m109a2 | The M109A2, an American tracked 155 mm howitzer. The M109 has supported Western armies since the 1960s.
+usa_spa_m110a1 | The M110A1, a heavy American tracked howitzer of 203 mm. It fires large shells from far behind the line, with its crew in the open.
+usa_spaa_adats | ADATS, eight laser-guided missiles on a tracked vehicle, meant for both aircraft and tanks. Canada and Thailand bought it.
+usa_spaa_hmmwv_avenger | The Avenger, a turret with eight Stinger missiles and a machine gun on a Humvee. It protects troops and bases against helicopters, drones and low aircraft.
+usa_spaa_m247 | The M247 Sergeant York, an American anti-aircraft tank with two 40 mm guns. It failed its tests and was cancelled in 1985.
+usa_tempest_launcher, usa_tempest_site | A fictional American coastal missile site. It fires on ships from the shore.
+usa_tomahawk_launcher | A coastal launcher for the anti-ship version of the Tomahawk cruise missile. It fires at ships that others have found.
+wp_car_ural | The Ural-4320, a rugged Soviet six-wheeled truck for troops and supplies. Unarmed.
+wp_car_ural_command | A Ural truck with a command cabin and radios. It leads the units around it.
+wp_cross_slot | A Soviet coastal radar site, called Cross Slot by NATO. It watches the sea and warns of ships.
+wp_p-10_radar, wp_p-14_radar, wp_p-15_radar, wp_p-18_radar, wp_p-19_radar, wp_p-35_radar | A Soviet air search radar of the Cold War. It finds aircraft for interceptors and missile batteries. Without such radars the batteries must search for themselves.
+wp_son-9 | The SON-9, a Soviet radar of the 1950s that aims anti-aircraft guns, known to NATO as Fire Can.
+wp_mbt_t-55, wp_mbt_t-55amd-1, wp_mbt_t-55m | The T-55, the Soviet tank of the 1950s that was built in larger numbers than almost any other. The M and AMD versions got more armour and better fire control in the 1980s.
+wp_mbt_t-72a, wp_mbt_t-72b-1989, wp_mbt_t-72m1 | The T-72, a Soviet main battle tank with a 125 mm gun and an automatic loader, exported all over the world. The M1 is an export version, the B has thicker armour.
+wp_mlrs_bm-21 | The BM-21 Grad, forty rocket tubes on a truck. It covers an area with fire within seconds and drives off.
+wp_sam_site_sa-2, wp_sam_site_sa-2_modernized | An S-75 site, the Soviet high-altitude missile that shot down a U-2 in 1960 and fought over Vietnam. Old and well known, but its large missiles still kill. NATO name: SA-2 Guideline.
+wp_sa-3_launcher | A launcher of the S-125, a Soviet missile of the 1960s against lower targets. NATO name: SA-3 Goa.
+wp_sam_site_sa-3 | An S-125 site, made to catch aircraft that fly below the S-75. One of these shot down an F-117 in 1999. NATO name: SA-3 Goa.
+wp_sa-4_launcher | A tracked launcher with two large Krug missiles, a Soviet army system of the 1960s. NATO name: SA-4 Ganef. It needs the battery's radar.
+wp_sa-4_longtruck | The search radar of a Krug (SA-4) battery. It finds targets for the fire-control radar.
+wp_sa-4_pathand | The fire-control radar of a Krug (SA-4) battery. It guides the missiles, so the launchers depend on it.
+wp_sam_site_sa-5 | An S-200 site with very large long-range missiles, made against bombers and radar aircraft. It is fixed in place and easy to find. NATO name: SA-5 Gammon.
+wp_sa-6_launcher | A tracked launcher with three Kub missiles, a Soviet army system that surprised Israel in 1973. NATO name: SA-6 Gainful. It needs the battery's radar.
+wp_sa-6_straightflush | The radar of a Kub (SA-6) battery. It searches and guides for all its launchers: destroy it and they are blind.
+wp_sa-7_launcher | A soldier with the Strela-2, the first Soviet shoulder-fired missile. It homes on heat and threatens low, slow aircraft. NATO name: SA-7 Grail.
+wp_sa-8_launcher | The Osa, a six-wheeled amphibious vehicle with radar and missiles together. It protects troops against low flyers. NATO name: SA-8 Gecko.
+wp_sa-10_tel | A launcher of the S-300, the Soviet long-range system of the 1980s, with four missiles fired vertically. It needs the battery's radar. NATO name: SA-10 Grumble.
+wp_sa-10_flaplid | The fire-control radar of an S-300 battery, called Flap Lid by NATO. It follows several targets at once. The launchers depend on it.
+wp_sam_site_sa-10 | An S-300 battery: a radar and launchers with long-range missiles that cover a wide area. NATO name: SA-10 Grumble.
+wp_sam_site_sa_20a, wp_sam_site_sa_20b | A battery of the later S-300PMU family, with a better radar and missiles than the first S-300. Exported to China among others. NATO name: SA-20 Gargoyle.
+wp_sam_site_sa_21 | An S-400 battery, Russia's main long-range air defence system since 2007, with several kinds of missiles. China bought it too. NATO name: SA-21 Growler.
+wp_sa-11_launcher | A tracked Buk-M1 launcher with four missiles and its own radar, so it can fight alone if it must. NATO name: SA-11 Gadfly.
+wp_sa-11_radar | The search radar of a Buk-M1 battery. It finds targets for the launchers.
+wp_sam_site_sa-11 | A Buk-M1 battery: a search radar and tracked launchers with radars of their own. It protects armies in the field and moves often. NATO name: SA-11 Gadfly.
+wp_sa-13_launcher | The Strela-10, short-range heat-seeking missiles on a tracked carrier. It gives no radar warning. NATO name: SA-13 Gopher.
+wp_sa-17_launcher | A launcher of the Buk-M2, the modernised Russian medium-range system with a better radar on each vehicle. NATO name: SA-17 Grizzly.
+wp_sa-27_launcher | A launcher of the Buk-M3, the newest version of the Russian medium-range system, with more missiles in closed tubes. NATO name: SA-27 Gollum.
+wp_spa_2s3 | The 2S3 Akatsiya, a Soviet tracked howitzer of 152 mm from the 1970s, still widely used.
+wp_spaa_sa-19, wp_spaa_sa-19a | The Tunguska, a Russian tracked vehicle with two 30 mm guns, eight missiles and its own radar. It protects tank units. NATO name: SA-19 Grison.
+wp_spaa_zsu-23-4, wp_spaa_zsu-23-4m4 | The Shilka, a Soviet tracked vehicle with four radar-aimed 23 mm guns. Deadly to anything low and close since the 1960s. The M4 version adds missiles and newer electronics.
+wp_zsu-57 | The ZSU-57-2, a Soviet anti-aircraft tank of the 1950s with two 57 mm guns, aimed by eye.
+wp_spaa_mt-lb_2m-3 | An MT-LB carrier with an old naval twin 25 mm gun on top, an improvised vehicle seen in the war in Ukraine.
+wp_spaa_mt-lb_s-60 | An MT-LB carrier with a 57 mm S-60 gun on top, an improvised vehicle.
+wp_spaa_mt-lb_zu-23 | An MT-LB carrier with a twin 23 mm ZU-23 gun, against low aircraft and light ground targets.
+wp_tbm_scud_b_tel | A truck that carries and fires one Scud-B ballistic missile. Not precise, but hard to find before it fires.
+wp_td_2s25 | The 2S25 Sprut-SD, a light Russian tank destroyer with a 125 mm gun for the airborne forces. It can swim and be dropped by parachute, but is thinly armoured.
+port_ashdod | Ashdod, a large Israeli port on the Mediterranean south of Tel Aviv.
+port_haifa | Haifa, Israel's northern port and the main base of its navy.
+port_telaviv | Tel Aviv, on Israel's Mediterranean coast.
+port_latakia | Latakia, Syria's main port on the Mediterranean.
+port_belfast | Belfast, the main port of Northern Ireland and home of a famous shipyard.
+port_dublin | Dublin, the capital and main port of Ireland.
+port_holyhead | Holyhead in Wales, the ferry port for Ireland.
+port_liverpool | Liverpool, a major British port on the Irish Sea.
+port_milford_haven | Milford Haven in Wales, a deep natural harbour with large oil and gas terminals.
+port_dover | Dover, the British port at the narrowest part of the Channel.
+port_felixstowe | Felixstowe, Britain's largest container port, on the North Sea.
+port_weymouth | Weymouth, a harbour on the English Channel beside the old naval base of Portland.
+port_portsmouth | Portsmouth, a main base of the Royal Navy and home of its aircraft carriers.
+port_plymouth | Plymouth, with the naval base of Devonport, the largest in Western Europe.
+port_hmnb_clyde | HMNB Clyde at Faslane in Scotland, home of Britain's nuclear submarines.
+port_lossiemouth | Lossiemouth, on the north-east coast of Scotland, beside an important RAF base.
+port_chennai | Chennai, one of India's largest ports, on the Bay of Bengal.
+port_cochin | Kochi (Cochin), an Indian port and naval base on the south-west coast.
+port_diu | Diu, a small island harbour on India's west coast.
+port_mumbai | Mumbai, India's great western port and the home of its Western Naval Command.
+port_karachi | Karachi, Pakistan's largest port and its main naval base for most of its history.
+port_eastcoast_charleston | Charleston in South Carolina, a large US port and for long a naval base.
+port_eastcoast_halifax | Halifax in Nova Scotia, the main Atlantic base of the Canadian navy and once the gathering place of the great convoys.
+port_eastcoast_jacksonville | Jacksonville in Florida, a US port with a large naval air station for patrol aircraft.
+port_eastcoast_mayport | Mayport in Florida, a US naval base for destroyers and smaller ships.
+port_eastcoast_newport | Newport in Rhode Island, home of the US Naval War College.
+port_eastcoast_norfolk | Norfolk in Virginia, the largest naval base in the world and the home of the US Atlantic carriers.
+port_pg_asaluyeh | Asaluyeh, Iran's great gas terminal on the Persian Gulf.
+port_pg_bandar_abbas | Bandar Abbas, Iran's largest port and main naval base, right at the Strait of Hormuz.
+port_pg_bandar_lengeh | Bandar Lengeh, an Iranian harbour on the Persian Gulf.
+port_pg_bushehr | Bushehr, an Iranian port and naval base on the Persian Gulf, near a nuclear power station.
+port_pg_dammam | Dammam, the main Saudi port on the Persian Gulf.
+port_pg_fujairah | Fujairah in the United Arab Emirates, outside the Strait of Hormuz: a large oil port and anchorage.
+port_pg_kish | Kish, an Iranian island in the Persian Gulf.
+port_pg_kuwait | Kuwait City, the main port of Kuwait.
+port_pg_minah_al_ahmadi | Mina al-Ahmadi, Kuwait's main oil terminal.
+port_pg_umm_quasr | Umm Qasr, Iraq's deep-water port and naval base.
+port_ussr_kandalaksha | Kandalaksha, a Russian port at the end of the White Sea.
+port_ussr_severomorsk | Severomorsk near Murmansk, the headquarters of the Russian Northern Fleet.
+[vessels]
+ko_ddg-991 | The Sejong the Great class, South Korea's large Aegis destroyers of 2008 to 2012. With more missile cells than most ships of their kind they defend a whole group against aircraft, and they also carry Korean anti-ship and land attack missiles.
+ko_ddg-995 | The Jeongjo the Great class, the second generation of Korean Aegis destroyers, in service from 2024. Newer electronics and sonar, and larger cells for Korean missiles, let them defend against ballistic missiles as well.
+ko_ddh-971 | The Gwanggaeto the Great class, three Korean destroyers of the late 1990s, with Sea Sparrow missiles for their own defence. Useful escorts against submarines.
+ko_ddh-975_kvls | The Chungmugong Yi Sun-sin class, six Korean destroyers of the 2000s with SM-2 missiles and a helicopter. These have Korean cells added for anti-submarine and cruise missiles. They often sail off Somalia.
+ko_ff-951 | The Ulsan class, South Korea's first home-built frigates, from the 1980s. They carry guns and anti-ship missiles but almost no air defence. The newer frigates replace them.
+ko_ffg-811 | The Incheon class, the first of the new Korean frigates, from 2013. A general-purpose ship with anti-ship missiles, a close-defence launcher and a helicopter.
+ko_ffg-818 | The Daegu class, the second series of new Korean frigates. Quiet electric drive and a towed sonar make them good at hunting submarines, and they have vertical launch cells.
+ko_ffg-828 | The Chungnam class, the third series of new Korean frigates, from 2024. A fixed multi-face radar in the mast watches all round and improves their air defence.
+ko_kddx | The KDDX, a planned Korean destroyer between the large Aegis ships and the frigates, with Korean radar, combat system and missiles.
+ko_lph-6111, ko_lph-6112 | The Dokdo class, South Korea's large amphibious ships. They land marines with helicopters from a flat deck and with hovercraft from the dock, and can lead a task force.
+ko_ocean-4300_pn, ko_ocean-4300 | The Ocean 4300, an export frigate design from the Korean yard Hanwha Ocean.
+ko_hdf-3600 | The HDF-3600, an export frigate design from the Korean yard HD Hyundai Heavy Industries.
+ko_ffg-471 | The Bhumibol Adulyadej, a frigate built in South Korea for the Royal Thai Navy from the design of the Korean KDX-I. In service since 2019 and Thailand's best escort.
+ko_ffx-batch-iv | The fourth series of new Korean frigates, a further step after the Chungnam class.
+ko_opv | An offshore patrol ship built in South Korea. Made to watch waters and enforce the law, with light weapons only.
+ko_pcc-756, ko_pcc-756_pn | The Pohang class, small Korean corvettes of the 1980s for coastal waters. One, the Cheonan, was sunk in 2010. Several went to other navies, the Philippines among them.
+ko_pkg-711, ko_pkg-711_scl | The Yoon Youngha class, fast Korean missile boats named after the captain killed in the 2002 clash with North Korea. They guard the sea border and attack ships with missiles.
+ko_pkm-329 | The older Chamsuri boats, fast gunboats that have guarded South Korea's sea border since the 1970s.
+ko_pkmr-211 | The new Chamsuri boats, fast Korean patrol craft with a 76 mm gun and guided rockets against small attackers near the sea border.
+pn_ffg-06 | The Miguel Malvar class, two frigates built in South Korea for the Philippine Navy, delivered in 2025. With vertical launch cells and anti-ship missiles they are its strongest ships.
+pn_ffg-150, pn_ffg-150_2 | The Jose Rizal class, two frigates built in South Korea for the Philippine Navy in 2020 and 2021, its first modern warships with missiles. One version here has vertical launch cells fitted, for which the real ships only have space.
+wp_bpk_udaloy3 | A fictional third version of the Udaloy: the large Russian anti-submarine destroyer with newer weapons. It does not exist in reality.
+wp_bpk_udaloy_98 | The Udaloy class as it was in the late 1990s: large anti-submarine destroyers with a powerful bow sonar, long-range anti-submarine missiles and two helicopters. They have little against ships.
+wp_em_sovremenny_98 | The Sovremennyy class as it was in the late 1990s: destroyers built to attack ships with eight supersonic Moskit missiles, with medium-range air defence. Their steam plant gave trouble. China bought four.
+wp_skr_admiral_grigorovich_rsa | The Admiral Grigorovich class, Russian frigates of the 2010s for the Black Sea Fleet. They carry Kalibr or Oniks missiles in vertical cells and medium-range air defence. India operates close relatives.
+ins_ddg_kolkata | The Kolkata class, three Indian guided missile destroyers from 2014, with BrahMos anti-ship missiles, a fixed multi-face radar and Barak 8 air defence missiles.
+ins_ddg_visakhapatnam | The Visakhapatnam class, the improved successor of the Kolkata class: four Indian destroyers with BrahMos and Barak 8 missiles and a cleaner, stealthier shape.
+ins_ffg_nilgiri | The new Nilgiri class, stealthy Indian frigates in service from 2025, with BrahMos anti-ship missiles and Barak 8 air defence.
+ins_ffg_shivalik | The Shivalik class, India's first stealth frigates, from 2010. General-purpose ships with anti-ship missiles and two helicopters.
+ir_ffg_alvand_95 | The Alvand class, small British-built frigates that Iran received around 1970 and has kept running since, here with Chinese anti-ship missiles as in the 1990s.
+ir_ptg_peykaap_2, ir_ptg_peykaap_3, ir_ptg_peykaap_3_export | The Peykaap, a small and very fast Iranian boat with two anti-ship missiles and, on some, torpedoes. They attack in groups from many directions and hide along the coast.
+jmsdf_cvn_yamato | A fictional Japanese nuclear-powered aircraft carrier named after the battleship. It does not exist in reality.
+jmsdf_ssn_unryu, jmsdf_ssn_zuiho | A fictional Japanese nuclear-powered attack submarine. In reality all of Japan's submarines are diesel-electric.
+plan_cg_type1164e | A fictional Chinese version of the Russian Slava-class cruiser, with large anti-ship missiles and long-range air defence.
+plan_ffg_type_054b | The Type 054B, China's newest frigate, in service from 2025. Larger than the Type 054A, with a rotating flat-panel radar and room for a bigger helicopter. An escort against submarines and aircraft.
+plan_lha_type1143e | A fictional Chinese ship based on the Soviet Kiev class, half cruiser and half aircraft carrier.
+plan_sshn_type_100 | A fictional Chinese submarine that carries aircraft. Nothing like it exists in reality.
+plan_ssn_type_095_rsa | The Type 095, the next Chinese nuclear-powered attack submarine, expected to be much quieter than the Type 093. Little about it is known for certain.
+ran_ddg_hobart_alt_early, ran_ddg_hobart_alt_late | The Hobart class, Australia's three Aegis destroyers, from 2017, based on a Spanish design. They protect a group with SM-2 missiles, and later get newer missiles and Tomahawk.
+ran_ffg_adelaide_ffg_upgrade | The Adelaide class, Australia's version of the American Perry frigate, after its upgrade in the 2000s with vertical cells for ESSM and better sonar.
+usn_bbg_ulysses_s_grant | A fictional American battleship. It does not exist in reality.
+usn_cg_ticonderogavls, usn_cg_ticonderogavls_early | The Ticonderoga class with vertical launch cells: American Aegis cruisers with more missiles than most other ships. They command the air defence of a carrier group. The last ones are leaving service in the 2020s.
+usn_cvn_nimitz_alt | A fictional version of the Nimitz class, the American nuclear-powered aircraft carrier.
+usn_ddg_oldendorf, usn_ddg_richard_morris | A fictional class of American destroyers. It does not exist in reality.
+usn_ffg_oliver_hazard_perry_vls_refit | The Oliver Hazard Perry class with a vertical launcher in place of its old missile launcher, much as Australia rebuilt its own. The US Navy never did this. An economical escort with a towed sonar and helicopters.
+usn_phm_pegasus_rsa, usn_phm_pegasus_rsa_early | A fictional development of the Pegasus class, the American hydrofoil missile boats: small, very fast and armed with anti-ship missiles.
+wp_mrk_nanuchka3_rsa | The Nanuchka III class, small Soviet missile ships that carry large anti-ship missiles for their size. Made for coastal seas, with little to defend themselves.
+wp_rkr_slava_98 | The Slava class as it was in the late 1990s: large Russian cruisers with sixteen heavy anti-ship missiles along the sides and long-range S-300 air defence. The Moskva was sunk in 2022.

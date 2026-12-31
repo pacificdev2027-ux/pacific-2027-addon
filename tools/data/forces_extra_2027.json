@@ -1,0 +1,45 @@
+{
+ "_about": "Forces the fork's order of battle left out. RAN by 2027: Hobart-class DDGs Hobart, Brisbane, Sydney; Anzac-class FFHs (Perth in long refit); Canberra and Adelaide LHDs; Supply and Stalwart AORs; Collins boats (two usually in deep maintenance).",
+ "forces": [
+  {
+   "name": "RAN Surface Combat Group",
+   "side": "blue",
+   "base": "darwin",
+   "type": "Surface",
+   "cargo": "full",
+   "units": [
+    "ran_ddg_hobart x2 named HMAS Hobart DDG-39; HMAS Sydney DDG-42",
+    "ran_ffh_anzac x2 named Parramatta; Ballarat",
+    "ran_oa_supply named HMAS Supply A195"
+   ]
+  },
+  {
+   "name": "RAN Amphibious Ready Group",
+   "side": "blue",
+   "base": "darwin",
+   "type": "Surface",
+   "units": [
+    "ran_lhd_canberra_late named Adelaide (Air Assault) L01",
+    "ran_ffh_anzac named Toowoomba"
+   ]
+  },
+  {
+   "name": "RAN Submarine Patrol, Farncomb",
+   "side": "blue",
+   "base": "darwin",
+   "type": "Surface",
+   "units": [
+    "ran_ssg_collins named HMAS Farncomb S74"
+   ]
+  },
+  {
+   "name": "RAN Submarine Patrol, Waller",
+   "side": "blue",
+   "base": "darwin",
+   "type": "Surface",
+   "units": [
+    "ran_ssg_collins named HMAS Waller S75"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1367 @@
+{
+ "_about": "Pacific 2027 shipyard catalogue (merged by convert_campaign.py: entries replace a fork entry with the same unit, side and nation; fork entries not listed here are kept). Only units from the base game or mods the user has enabled. Tiers: workhorses 0-1, advanced 2-3, top-end 4-5. 'limit' is the most in service per nation (afloat + ordered); entries sharing a 'pool' share that total.",
+ "entries": [
+  {
+   "unit": "usn_ddg_burke_f1_052_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 0,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f1_062_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 0,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f2_075_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f2a_081_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f2a_085_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f2a_099_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f2a_117",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f2a_088_laser",
+   "side": "blue",
+   "nation": "US",
+   "tier": 3,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_ddg_burke_f3_125",
+   "side": "blue",
+   "nation": "US",
+   "tier": 3,
+   "limit": 40,
+   "pool": "us_burke"
+  },
+  {
+   "unit": "usn_cg_bunker_hill_vls_2024_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "limit": 4
+  },
+  {
+   "unit": "usn_ddg-1000_cps",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "limit": 3
+  },
+  {
+   "unit": "usn_ffg_constellation",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "limit": 6
+  },
+  {
+   "unit": "usn_lcs_freedom_suw_late",
+   "side": "blue",
+   "nation": "US",
+   "tier": 0,
+   "limit": 8
+  },
+  {
+   "unit": "usn_ssn_los_angeles_flt3_2026",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "limit": 12
+  },
+  {
+   "unit": "usn_ssn_virginia_block2",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "limit": 16,
+   "pool": "us_virginia"
+  },
+  {
+   "unit": "usn_ssn_virginia_block3",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "limit": 16,
+   "pool": "us_virginia"
+  },
+  {
+   "unit": "usn_ssn_virginia_block4",
+   "side": "blue",
+   "nation": "US",
+   "tier": 3,
+   "limit": 16,
+   "pool": "us_virginia"
+  },
+  {
+   "unit": "usn_ssn_virginia_block5",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "limit": 16,
+   "pool": "us_virginia"
+  },
+  {
+   "unit": "usn_ssgn_virginia_blk5_vpm",
+   "side": "blue",
+   "nation": "US",
+   "tier": 5,
+   "limit": 16,
+   "pool": "us_virginia"
+  },
+  {
+   "unit": "usn_ssn_seawolf",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "limit": 3
+  },
+  {
+   "unit": "usn_ssgn_ohio",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "limit": 2
+  },
+  {
+   "unit": "usn_cvn_nimitz_2025",
+   "side": "blue",
+   "nation": "US",
+   "tier": 5,
+   "limit": 3,
+   "days": 30
+  },
+  {
+   "unit": "usn_cvn_ford",
+   "side": "blue",
+   "nation": "US",
+   "tier": 5,
+   "limit": 1,
+   "days": 30
+  },
+  {
+   "unit": "usn_lhd_wasp",
+   "side": "blue",
+   "nation": "US",
+   "tier": 3,
+   "limit": 3,
+   "days": 20
+  },
+  {
+   "unit": "usn_lpd_austin",
+   "side": "blue",
+   "nation": "US",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "usn_ao_t2",
+   "side": "blue",
+   "nation": "US",
+   "tier": 0,
+   "limit": 4
+  },
+  {
+   "unit": "usn_ae_kilauea",
+   "side": "blue",
+   "nation": "US",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "usn_aoe_sacramento",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "limit": 2
+  },
+  {
+   "unit": "usn_fa-18e",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_fa-18f",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_fa-18e_blk3",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_fa-18f_blk3",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_ea-18g_2020",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_e-2d",
+   "side": "blue",
+   "nation": "US",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_p-8a",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "fr_mq-9a",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_f-16cm-bl52d",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_f-15e_SE",
+   "side": "blue",
+   "nation": "US",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_f-35a",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "usmc_f-35b",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_f-35c",
+   "side": "blue",
+   "nation": "US",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_f-22_s6",
+   "side": "blue",
+   "nation": "US",
+   "tier": 5,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_b-2_spirit",
+   "side": "blue",
+   "nation": "US",
+   "tier": 5,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_b-52g",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_e-3a",
+   "side": "blue",
+   "nation": "US",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_kc-10",
+   "side": "blue",
+   "nation": "US",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "jmsdf_kongo_modern",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 1,
+   "limit": 4,
+   "pool": "jp_kongo"
+  },
+  {
+   "unit": "jmsdf_kongo_tomahawk",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 2,
+   "limit": 4,
+   "pool": "jp_kongo"
+  },
+  {
+   "unit": "jmsdf_ddg_atago",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 3,
+   "limit": 2
+  },
+  {
+   "unit": "jmsdf_ddg_maya",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 4,
+   "limit": 2
+  },
+  {
+   "unit": "jmsdf_akizuki",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 1,
+   "limit": 4
+  },
+  {
+   "unit": "jmsdf_dd_asahi",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 2,
+   "limit": 2
+  },
+  {
+   "unit": "jmsdf_murasame_essm",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 0,
+   "limit": 9
+  },
+  {
+   "unit": "jmsdf_takanami_essm",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 0,
+   "limit": 5
+  },
+  {
+   "unit": "jmsdf_mogami",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 1,
+   "limit": 12
+  },
+  {
+   "unit": "jmsdf_ddh_hyuuga",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 2,
+   "limit": 2,
+   "days": 20
+  },
+  {
+   "unit": "jmsdf_ddh_kaga",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 4,
+   "limit": 2,
+   "days": 20
+  },
+  {
+   "unit": "js_ss_oyashio",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 0,
+   "limit": 9
+  },
+  {
+   "unit": "js_ss_soryu_aip",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 1,
+   "limit": 12,
+   "pool": "jp_soryu"
+  },
+  {
+   "unit": "js_ss_soryu_lithium",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 2,
+   "limit": 12,
+   "pool": "jp_soryu"
+  },
+  {
+   "unit": "js_ss_taigei",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 3,
+   "limit": 7
+  },
+  {
+   "unit": "jmsdf_aoe_mashu",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "usn_lpd_austin",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "rok_f15k",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_f-16cm-bl52d",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_f-35a",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "jasdf_f-35b",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_e-2d",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_p-8a",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_e-3a",
+   "side": "blue",
+   "nation": "Japan",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "ko_ddg-991",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 3,
+   "limit": 3
+  },
+  {
+   "unit": "ko_ddg-995",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 4,
+   "limit": 3
+  },
+  {
+   "unit": "ko_kddx",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 5,
+   "limit": 2
+  },
+  {
+   "unit": "ko_ddh-971",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "ko_ddh-975_kvls",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 1,
+   "limit": 6
+  },
+  {
+   "unit": "ko_ffg-811",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 0,
+   "limit": 6
+  },
+  {
+   "unit": "ko_ffg-818",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 1,
+   "limit": 8
+  },
+  {
+   "unit": "ko_ffg-828",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 2,
+   "limit": 6
+  },
+  {
+   "unit": "ko_pkg-711",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 0,
+   "limit": 18
+  },
+  {
+   "unit": "ko_lph-6111",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 2,
+   "limit": 2,
+   "days": 20
+  },
+  {
+   "unit": "ger_ssk_type_212a_batch1",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 1,
+   "limit": 9
+  },
+  {
+   "unit": "ran_ssg_collins",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 3,
+   "limit": 3
+  },
+  {
+   "unit": "rok_f5e",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "rok_fa50",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "rok_kf16",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "rok_f15k",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "rok_kf21",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "rok_f35a",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "rok_p-3c",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_e-7a",
+   "side": "blue",
+   "nation": "South_Korea",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "ran_ffh_anzac",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 0,
+   "limit": 8
+  },
+  {
+   "unit": "ran_ddg_hobart",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 3,
+   "limit": 3
+  },
+  {
+   "unit": "ran_ffg_mogami_yarra",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 3,
+   "limit": 3
+  },
+  {
+   "unit": "ran_lhd_canberra_late",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 3,
+   "limit": 2,
+   "days": 20
+  },
+  {
+   "unit": "ran_ssg_collins",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 1,
+   "limit": 6
+  },
+  {
+   "unit": "ran_oa_supply",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "raaf_fa-18f",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_ea-18g_2026",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_f-35a",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_p8",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "raaf_e-7a",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "aus_a330_mrtt",
+   "side": "blue",
+   "nation": "Australia",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "roc_ffg_cheng_kung",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 0,
+   "limit": 8
+  },
+  {
+   "unit": "roc_ffg_kangding_2026",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 1,
+   "limit": 6
+  },
+  {
+   "unit": "roc_ddg_keelung",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 1,
+   "limit": 4
+  },
+  {
+   "unit": "ko_pkg-711",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 0,
+   "limit": 24
+  },
+  {
+   "unit": "roc_ssk_hai_lung",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 1,
+   "limit": 2
+  },
+  {
+   "unit": "roc_ssk_hai_kun",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 2,
+   "limit": 4
+  },
+  {
+   "unit": "usn_lpd_austin",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 1,
+   "limit": 1
+  },
+  {
+   "unit": "usn_lst_newport",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "tw_m2k-5ei",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_f-16cm-bl52d",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_e-2d",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "usn_p-3c",
+   "side": "blue",
+   "nation": "RoC",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "phl_pt_jacinto",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "phl_fs_pohang",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "phl_ff_hamilton",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "ko_ocean-4300_pn",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 0,
+   "limit": 6
+  },
+  {
+   "unit": "pn_ffg-150",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 1,
+   "limit": 4,
+   "pool": "ph_rizal"
+  },
+  {
+   "unit": "pn_ffg-150_2",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 2,
+   "limit": 4,
+   "pool": "ph_rizal"
+  },
+  {
+   "unit": "pn_ffg-06",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 2,
+   "limit": 4
+  },
+  {
+   "unit": "phl_lpd_tarlac",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "rok_f-50_ph",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "usaf_f-16cm-bl52d",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "usmc_f-35b",
+   "side": "blue",
+   "nation": "Philippines",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "plan_type_056a",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 50
+  },
+  {
+   "unit": "plan_type_054a_p1",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 40,
+   "pool": "cn_054a"
+  },
+  {
+   "unit": "plan_type_054a_p2",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 40,
+   "pool": "cn_054a"
+  },
+  {
+   "unit": "plan_type_054a_p3",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "limit": 40,
+   "pool": "cn_054a"
+  },
+  {
+   "unit": "plan_type_054a_p4",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "limit": 40,
+   "pool": "cn_054a"
+  },
+  {
+   "unit": "plan_type_054a_p5",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "limit": 40,
+   "pool": "cn_054a"
+  },
+  {
+   "unit": "plan_type_054_p2",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "plan_type_054b_p1",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "limit": 6
+  },
+  {
+   "unit": "plan_type_051c",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "plan_type_052c",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "limit": 6
+  },
+  {
+   "unit": "plan_type_052d_p1",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "limit": 30,
+   "pool": "cn_052d"
+  },
+  {
+   "unit": "plan_type_052d_p2_1",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "limit": 30,
+   "pool": "cn_052d"
+  },
+  {
+   "unit": "plan_type_052d_p2_2",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "limit": 30,
+   "pool": "cn_052d"
+  },
+  {
+   "unit": "plan_type_052d_p3",
+   "side": "red",
+   "nation": "China",
+   "tier": 3,
+   "limit": 30,
+   "pool": "cn_052d"
+  },
+  {
+   "unit": "plan_type_052d_p4",
+   "side": "red",
+   "nation": "China",
+   "tier": 3,
+   "limit": 30,
+   "pool": "cn_052d"
+  },
+  {
+   "unit": "plan_type_055_2026",
+   "side": "red",
+   "nation": "China",
+   "tier": 4,
+   "limit": 10
+  },
+  {
+   "unit": "plan_ss_type_039a",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 30,
+   "pool": "cn_039"
+  },
+  {
+   "unit": "plan_ss_type_039b",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "limit": 30,
+   "pool": "cn_039"
+  },
+  {
+   "unit": "fork_ss_kilo_636m",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "limit": 10
+  },
+  {
+   "unit": "plan_ssn_type_093a_rsa",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "limit": 10,
+   "pool": "cn_093"
+  },
+  {
+   "unit": "plan_ssn_type_093b_rsa",
+   "side": "red",
+   "nation": "China",
+   "tier": 3,
+   "limit": 10,
+   "pool": "cn_093"
+  },
+  {
+   "unit": "plan_cv16_liaoning",
+   "side": "red",
+   "nation": "China",
+   "tier": 4,
+   "limit": 2,
+   "days": 30
+  },
+  {
+   "unit": "plan_cv_type_003",
+   "side": "red",
+   "nation": "China",
+   "tier": 5,
+   "limit": 1,
+   "days": 30
+  },
+  {
+   "unit": "plan_lst_yukan",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 30
+  },
+  {
+   "unit": "wp_vt_boris_chilikin",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 3
+  },
+  {
+   "unit": "wp_vt_kazbek",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "limit": 2
+  },
+  {
+   "unit": "plaaf_j-10a",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_j-11b",
+   "side": "red",
+   "nation": "China",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_j-10c",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_j-11bg",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "wp_su-30mkk",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_j-16",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_j-16d",
+   "side": "red",
+   "nation": "China",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_j-20a",
+   "side": "red",
+   "nation": "China",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "plan_j-35",
+   "side": "red",
+   "nation": "China",
+   "tier": 5,
+   "aircraft": true
+  },
+  {
+   "unit": "plan_j-15t",
+   "side": "red",
+   "nation": "China",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_h-6k_early",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_h-6k_late",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_h-6j",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_h-6n",
+   "side": "red",
+   "nation": "China",
+   "tier": 3,
+   "aircraft": true
+  },
+  {
+   "unit": "plaaf_kj-500",
+   "side": "red",
+   "nation": "China",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "plan_kj-600",
+   "side": "red",
+   "nation": "China",
+   "tier": 4,
+   "aircraft": true
+  },
+  {
+   "unit": "plan_y-9fq",
+   "side": "red",
+   "nation": "China",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "wp_skr_admiral_grigorovich_rsa",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 1,
+   "limit": 6
+  },
+  {
+   "unit": "wp_skr_admiral_gorshkov_rsa",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 3,
+   "limit": 2
+  },
+  {
+   "unit": "wp_bpk_udaloy3",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 2,
+   "limit": 4
+  },
+  {
+   "unit": "wp_rkr_varyag_12",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 4,
+   "limit": 1
+  },
+  {
+   "unit": "fork_ss_kilo_636m",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 0,
+   "limit": 8
+  },
+  {
+   "unit": "wp_ssn_akula1_971i",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 2,
+   "limit": 3
+  },
+  {
+   "unit": "wp_ssgn_oscar2",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 2,
+   "limit": 3
+  },
+  {
+   "unit": "wp_ssgn_yasen_m",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 4,
+   "limit": 3
+  },
+  {
+   "unit": "wp_bdk_ropucha",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 0,
+   "limit": 4
+  },
+  {
+   "unit": "wp_il-38",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "wp_tu-142m",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 0,
+   "aircraft": true
+  },
+  {
+   "unit": "wp_tu-22m2",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 1,
+   "aircraft": true
+  },
+  {
+   "unit": "wp_su-30sm",
+   "side": "red",
+   "nation": "Soviet",
+   "tier": 2,
+   "aircraft": true
+  },
+  {
+   "unit": "wp_ss_romeo",
+   "side": "red",
+   "nation": "North_Korea",
+   "tier": 0,
+   "limit": 20
+  },
+  {
+   "unit": "wp_ptg_osa1",
+   "side": "red",
+   "nation": "North_Korea",
+   "tier": 0,
+   "limit": 12
+  },
+  {
+   "unit": "wp_mig-27",
+   "side": "red",
+   "nation": "North_Korea",
+   "tier": 0,
+   "aircraft": true
+  }
+ ],
+ "values": {
+  "_about": "Minimum point values (max(existing, floor)) for ship and aircraft classes. The campaign's 'values' are the fork's economy scale (DCM uses value instead of the game's UnitCostValue/20). Two cases: classes DCM's log flags as 'standard weapons worth their price or more' (hull priced at 1 point), and catalogue classes the fork never valued (they would sell at UnitCostValue/20, e.g. a carrier at 500).",
+  "floors": {
+   "roc_ssk_hai_kun": 720,
+   "roc_ssk_hai_lung": 600,
+   "plan_ss_type_039a": 800,
+   "jmsdf_takanami_essm": 900,
+   "jmsdf_murasame_essm": 700,
+   "usn_ssgn_ohio": 3600,
+   "wp_rkr_varyag_12": 2600,
+   "usn_cvn_nimitz_2025": 6500,
+   "usn_cvn_ford": 7500,
+   "usn_lhd_wasp": 2600,
+   "jmsdf_ddh_kaga": 2600,
+   "jmsdf_ddh_hyuuga": 1800,
+   "jmsdf_aoe_mashu": 250,
+   "ko_lph-6111": 1500,
+   "ko_kddx": 3400,
+   "ran_ffg_mogami_yarra": 1100,
+   "ran_lhd_canberra_late": 2200,
+   "phl_lpd_tarlac": 300,
+   "ko_ocean-4300_pn": 250,
+   "plan_cv16_liaoning": 3500,
+   "plan_cv_type_003": 5500,
+   "usn_ffg_constellation": 1400,
+   "wp_skr_admiral_gorshkov_rsa": 1200,
+   "usn_fa-18e_blk3": 520,
+   "aus_a330_mrtt": 180,
+   "wp_ptg_osa1": 40
+  }
+ }
+}

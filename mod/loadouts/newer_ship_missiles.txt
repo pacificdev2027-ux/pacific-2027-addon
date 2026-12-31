@@ -1,0 +1,12 @@
+# Pacific 2027 add-on: a newer version of a missile in ships' and submarines' magazines, from a year on (src/Staff/NewerShipMissiles.cs).
+# Ship (a name, or a start with *) = old missile, first year, new missile. For each old missile the first line that fits a ship counts.
+# The US fires the Block II+ (N), everybody else the Block II (L).
+usn_*=usn_rgm-84d,2017,usn_rgm-84n
+usn_*=usn_rgm-84g,2017,usn_rgm-84n
+usn_*=usn_ugm-84d,2017,usn_ugm-84n
+usn_*=usn_ugm-84g,2017,usn_ugm-84n
+*=usn_rgm-84c,2008,usn_rgm-84l
+*=usn_rgm-84d,2008,usn_rgm-84l
+*=usn_rgm-84g,2008,usn_rgm-84l
+*=usn_ugm-84d,2008,usn_ugm-84l
+*=usn_ugm-84g,2008,usn_ugm-84l

@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+dist/
+__pycache__/
+*.pyc
+
+# Local leftovers
+*.bak
+*.bak-*
+*.log
+*.dmp
+*.sav
+*.acmi
+*.jsonl
+
+# Working files with paths of one machine
+tools/kinematics/
+
+# Files of others, not ours to publish
+mod/ammunition/b-2_lrasm_ER.ini
+mod/ui/Test/Settings_UI_Tactical.ini

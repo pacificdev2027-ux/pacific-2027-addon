@@ -1,0 +1,78 @@
+{
+  "year": 2027,
+  "classes": {
+    "usn_ssbn_columbia": { "nation": "US", "names": ["District of Columbia SSBN-826"] },
+    "wp_rkr_slava_16": {
+      "nation": "Soviet",
+      "names": [
+        "Marshal Ustinov RKR-088",
+        "Varyag"
+      ]
+    },
+    "wp_rkr_varyag_12": {
+      "nation": "Soviet",
+      "names": [
+        "Pyotr Velikiy"
+      ]
+    },
+    "wp_rkr_admiral_nakhimov_refit": {
+      "nation": "Soviet",
+      "names": [
+        "Admiral Nakhimov RKR-080"
+      ]
+    },
+    "wp_em_sovremenny_98": {
+      "nation": "Soviet",
+      "names": [
+        "Bystryy EM-676",
+        "Nastoychivyy EM-810",
+        "Burnyy EM-677",
+        "Bezboyaznennyy EM-682",
+        "Besstrashnyy EM-694",
+        "Boevoy EM-678"
+      ]
+    },
+    "wp_bpk_udaloy_98": {
+      "nation": "Soviet",
+      "names": [
+        "Admiral Tributs BPK-415",
+        "Admiral Panteleyev BPK-461",
+        "Admiral Vinogradov BPK-493",
+        "Severomorsk BPK-487",
+        "Admiral Levchenko BPK-405",
+        "Vice-Admiral Kulakov BPK-401"
+      ]
+    },
+    "usn_cvn_ford": {
+      "nation": "US",
+      "names": [
+        "CVN-79 John F. Kennedy",
+        "CVN-80 Enterprise",
+        "CVN-81 Doris Miller",
+        "CVN-82 William J. Clinton",
+        "CVN-83 George W. Bush"
+      ]
+    },
+    "pn_ffg-150": {
+      "nation": "Philippines",
+      "names": [
+        "BRP Jose Rizal FF-150",
+        "BRP Antonio Luna FF-151"
+      ]
+    },
+    "civ_ms_roro_a": {
+      "nation": "China",
+      "names": [
+        "Bohai Zuanzhu",
+        "Bohai Cuizhu",
+        "Bohai Jingzhu",
+        "Bohai Mazhu",
+        "Bohai Baozhu",
+        "Bohai Yinzhu",
+        "Zhonghua Fuxing",
+        "Bohai Shuzhu"
+      ]
+    }
+  },
+  "extras": {}
+}

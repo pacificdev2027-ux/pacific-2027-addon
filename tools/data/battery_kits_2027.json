@@ -1,0 +1,16 @@
+{
+  "_about": "Interceptors each battery unit carries, rounds per battery (launchers x rounds per launcher). Keys are 'interceptors' prefixes of the campaign's strikes section.",
+  "p2027BatteryKit": {
+    "usa_sam_site_pac-3_small": { "usn_pac3_mse": 48 },
+    "usa_sam_site_pac-2_small": { "usa_mim-104f": 24 },
+    "thaad_tel": { "thaad": 48 },
+    "roc_sam_site_tk3": { "roc_tk3": 24 },
+    "pla_sam_site_hq-9": { "pla_hq-9": 32 },
+    "pla_sam_site_hq-9_morden": { "pla_hq-9b": 32 },
+    "pla_sam_site_hq-22a": { "pla_hq-22a": 24 },
+    "pla_sam_site_hq-19": { "pla_hq-19": 24 },
+    "wp_sam_site_sa-21": { "wp_48n6e3": 16, "wp_40n6": 16 },
+    "fork_s-300pmu2_site": { "fork_48n6e2": 32 },
+    "wp_sam_site_sa-5": { "wp_sa-5": 12 }
+  }
+}

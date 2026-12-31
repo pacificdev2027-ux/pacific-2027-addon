@@ -1,0 +1,18 @@
+# Pacific 2027 add-on: laid over this aircraft's file by the plugin (src/Staff/OwnLoadouts.cs).
+# Two Harpoons on the wing pylons in place of the drop tanks: the F-15K had no anti-ship loadout at all.
+Add=AntiShipHarpoon
+
+[WeaponSystem1AntiShipHarpoon]
+ReadyUpTime=15
+CoolDownTime=120
+Station1=usn_aim-9x
+Station2=usn_aim-9x
+Station5=usn_aim-9x
+Station6=usn_aim-9x
+Station7=usn_aim-120d3
+Station8=usn_aim-120d3
+Station9=usn_aim-120d3
+Station10=usn_aim-120d3
+Station11=usaf_tank_610_f-15
+Station12=usn_agm-84d
+Station13=usn_agm-84d

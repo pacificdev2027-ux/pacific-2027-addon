@@ -1,0 +1,19 @@
+# Pacific 2027 add-on: laid over this aircraft's file by the plugin (src/Staff/OwnLoadouts.cs).
+# Two Harpoons: Taiwan's F-16Vs fly armed patrols with them. Missile and pylon place are the F-16 mod's own (its Greek Block 52+).
+Add=AntiShipHarpoon
+
+[WeaponSystem1]
+HarpoonPositions=0,-0.001879,-0.006698
+
+[WeaponSystem1AntiShipHarpoon]
+SubModelsToHide=aam_inner,podL,LAU-88_Left,LAU-88_Right,TER_Rack_Left,TER_Rack_Right,bru-61-inner,bru-61_outer,ECM_pyl,aam_in,bru57
+Station1=usn_aim-9x
+Station2=usn_aim-9x
+Station3=usaf_aim-120d|aim-120d-34
+Station4=usaf_aim-120d|aim-120d-34
+Station9=agm-84l|Harpoon
+Station10=agm-84l|Harpoon
+Station11=f16_anaaq-33|ANAAQ-33
+Station14=usaf_tank_300_f16
+Station15=usaf_tank_370_f16
+Station16=usaf_tank_370_f16

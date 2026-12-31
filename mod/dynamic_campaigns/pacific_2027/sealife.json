@@ -1,0 +1,10 @@
+{
+  "note": "Animals of the sea in a battle, besides the whales of campaign.json (traffic.marineLife). usual: how many there are within withinNm of the battle where the whole sea suits them; most: never more. depthM: least and greatest depth of water; coastNm: how close to a coast they like to be (0 = anywhere).",
+  "withinNm": 45,
+  "animals": [
+    { "unit": "bio_dolphin", "usual": 4, "most": 5, "depthM": [30, 12000], "coastNm": 0 },
+    { "unit": "bio_fish_school", "usual": 6, "most": 6, "depthM": [40, 1500], "coastNm": 0 },
+    { "unit": "bio_orca", "usual": 0.8, "most": 1, "depthM": [100, 12000], "coastNm": 0 },
+    { "unit": "bio_sperm_whale", "usual": 1.5, "most": 2, "depthM": [1000, 12000], "coastNm": 0 }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+ "_about": "Open-source-consensus corrections to the missile war (CMPR 2024/2025, CSIS Missile Threat, IISS, Reuters/38 North on KN-23). Applied last by convert_campaign.py. Same method for both sides: combat- or test-proven performance, not claims.",
+ "pools": {
+  "df-21d": {
+   "accuracy": 0.55,
+   "cep": "unproven against a moving ship at sea (2020 claim only)",
+   "perDay": 0.3,
+   "stock": 250
+  },
+  "df-26b": {
+   "accuracy": 0.5,
+   "cep": "unproven against a moving ship; longer flight, more target motion",
+   "perDay": 0.2
+  },
+  "df-26": {
+   "accuracy": 0.65,
+   "evasion": 0.2,
+   "perDay": 0.3,
+   "stock": 200
+  },
+  "df-17": {
+   "accuracy": 0.85,
+   "perDay": 0.5,
+   "stock": 300
+  },
+  "dark-eagle": {
+   "accuracy": 0.85
+  },
+  "kn-23": {
+   "accuracy": 0.6,
+   "cep": "50-100 m (Reuters, Feb 2025)",
+   "stock": 200
+  },
+  "hwasal": {
+   "accuracy": 0.6
+  },
+  "yj-21": {
+   "kind": "mrbm",
+   "evasion": 0.2,
+   "stock": 60
+  },
+  "yj-19": {
+   "kind": "cruise"
+  },
+  "yj-20": {
+   "rangeNm": 600
+  },
+  "yj-17": {
+   "rangeNm": 540
+  },
+  "zircon": {
+   "rangeNm": 430
+  },
+  "oniks": {
+   "rangeNm": 320
+  },
+  "phl-750": {
+   "rangeNm": 180,
+   "perDay": 0.4
+  },
+  "phl-370": {
+   "rangeNm": 150
+  },
+  "df-11a": {
+   "perDay": 0.1,
+   "stock": 100
+  },
+  "df-15b": {
+   "perDay": 0.4,
+   "stock": 220
+  },
+  "df-15c": {
+   "perDay": 0.2,
+   "stock": 80
+  },
+  "df-16": {
+   "perDay": 0.2,
+   "stock": 150
+  },
+  "df-21c": {
+   "perDay": 0.0,
+   "stock": 60
+  },
+  "cj-10": {
+   "stock": 300
+  },
+  "cj-100": {
+   "stock": 60
+  },
+  "tomahawk": {
+   "stock": 900
+  },
+  "jassm-er": {
+   "stock": 1500
+  },
+  "lrasm": {
+   "stock": 300
+  },
+  "prsm": {
+   "stock": 150
+  },
+  "jsm": {
+   "stock": 50
+  }
+ },
+ "interceptors": {
+  "plan_hhq-9c": {
+   "srbm": 0.5,
+   "mrbm": 0.3,
+   "irbm": 0.15,
+   "glide": 0.2
+  },
+  "pla_hq-9c": {
+   "srbm": 0.5,
+   "mrbm": 0.3,
+   "irbm": 0.15,
+   "glide": 0.15
+  },
+  "pla_hq-19": {
+   "mrbm": 0.6,
+   "irbm": 0.5,
+   "radiusNm": 115
+  },
+  "wp_9m96e2": {
+   "srbm": 0.35
+  },
+  "wp_sa-28b": {
+   "srbm": 0.35
+  }
+ },
+ "interceptorStocks": {
+  "China:plan_hhq-9c": {
+   "perDay": 1.3,
+   "stock": 200
+  },
+  "China:pla_hq-9c": {
+   "perDay": 1.3
+  },
+  "US:usn_pac3_mse": {
+   "stock": 300
+  },
+  "US:usn_rim-174": {
+   "stock": 250
+  },
+  "US:usn_rim-161": {
+   "stock": 60
+  },
+  "US:thaad": {
+   "stock": 60
+  }
+ },
+ "strikes": {
+  "evasionCap": 0.3,
+  "cruiseHorizonNm": 25
+ },
+ "_stocks": "Theatre share, same method both sides: the part of each DoD/IISS inventory plausibly committed to a Taiwan war (CMPR 2024/25 counts for China: ~900 SRBM, ~1,300 MRBM incl. nuclear, ~500 IRBM; US inventories and announced 2025-27 deliveries for JASSM-ER, LRASM, Tomahawk, PrSM, SM-6, PAC-3 MSE, SM-3, THAAD). Approximate.",
+ "airWings": {
+  "usn_cvn_ford": {
+   "usn_fa-18f_blk3": "Squadron24,12",
+   "usn_fa-18e_blk3": "Squadron8,12|Squadron18,12",
+   "usn_f-35c": "Squadron12,12",
+   "usn_ea-18g_2020": "Squadron17,7",
+   "usn_e-2d": "Squadron7,5",
+   "usn_mh-60r_p2": "Squadron11,7",
+   "usn_mh-60s": "Squadron8,4"
+  }
+ },
+ "_airWings": "CVW-8 on Ford by 2027: one F/A-18E squadron gives way to an F-35C squadron (the Navy's carrier wings each get an F-35C squadron through the late 2020s).",
+ "airlifts": {
+  "US": "usaf_c-17a",
+  "Australia": "usaf_c-17a"
+ },
+ "airliftPayloads": {
+  "usaf_c-17a": 77
+ },
+ "_airlifts": "The C-141 retired in 2006; US and RAAF airlift fleets fly the C-17A (77 t payload; the add-on's own C-17 unit).",
+ "ground": {
+  "airDefence": {
+   "US": [
+    "usa_sam_site_pac-3_small",
+    "adf_nasams_launcher"
+   ],
+   "Japan": [
+    "usa_sam_site_pac-3_small",
+    "jsdf_sam_type81"
+   ],
+   "South_Korea": [
+    "usa_sam_site_pac-3_small",
+    "usa_slm_tel_hmmwv"
+   ],
+   "RoC": [
+    "usa_sam_site_pac-3_small",
+    "nato_sam_skyguard",
+    "roc_sam_mim72_late"
+   ],
+   "Australia": [
+    "adf_nasams_launcher"
+   ],
+   "Philippines": [
+    "nato_sam_skyguard"
+   ],
+   "China": [
+    "pla_sam_site_hq-9_morden",
+    "pla_sam_site_hq-16b",
+    "pla_sam_site_hq-22a"
+   ],
+   "Soviet": [
+    "wp_sam_site_sa_21",
+    "wp_sam_site_sa-17"
+   ],
+   "North_Korea": [
+    "wp_sam_site_sa-3",
+    "wp_sam_site_sa-2"
+   ]
+  },
+  "garrisons": {
+   "US": [
+    "usa_harpoon_launcher_RGM84D"
+   ],
+   "Japan": [
+    "fork_jp_12ssm_site",
+    "jp_12ssmht"
+   ],
+   "South_Korea": [
+    "usa_harpoon_launcher_RGM84D"
+   ],
+   "RoC": [
+    "roc_asc_hf3",
+    "roc_asc_hf2",
+    "roc_mlrs_lt2000"
+   ],
+   "Australia": [
+    "usa_harpoon_launcher_RGM84D"
+   ],
+   "Philippines": [
+    "usa_harpoon_launcher_RGM84D"
+   ],
+   "China": [
+    "pla_yj-12_tel",
+    "pla_yj-62_tel"
+   ],
+   "Soviet": [
+    "wp_bal",
+    "wp_k300p_tel"
+   ],
+   "North_Korea": [
+    "pla_hy-2_launcher"
+   ]
+  },
+  "defences": {
+   "US": [
+    {
+     "unit": "usa_sam_site_pac-3_small",
+     "name": "Patriot PAC-3 MSE battery",
+     "tier": "hawk"
+    },
+    {
+     "unit": "adf_nasams_launcher",
+     "name": "NASAMS",
+     "tier": "long"
+    },
+    {
+     "unit": "usa_harpoon_launcher_RGM84D",
+     "name": "Coastal anti-ship missile battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "usa_radar_tps-63",
+     "name": "AN/TPS-63 radar",
+     "tier": "radar"
+    },
+    {
+     "unit": "usa_radar_tps-43",
+     "name": "AN/TPS-43 radar",
+     "tier": "radar"
+    }
+   ],
+   "Japan": [
+    {
+     "unit": "usa_sam_site_pac-3_small",
+     "name": "Patriot PAC-3 MSE (JASDF)",
+     "tier": "hawk"
+    },
+    {
+     "unit": "jsdf_sam_type81",
+     "name": "Type 81 SAM",
+     "tier": "short"
+    },
+    {
+     "unit": "jp_12ssmht",
+     "name": "Type 12 SSM (upgraded)",
+     "tier": "antiship"
+    },
+    {
+     "unit": "fork_jp_12ssm_site",
+     "name": "Type 12 SSM site",
+     "tier": "antiship"
+    },
+    {
+     "unit": "usa_radar_tps-63",
+     "name": "Search radar",
+     "tier": "radar"
+    }
+   ],
+   "South_Korea": [
+    {
+     "unit": "usa_sam_site_pac-3_small",
+     "name": "Patriot PAC-3",
+     "tier": "hawk"
+    },
+    {
+     "unit": "usa_slm_tel_hmmwv",
+     "name": "Short-range SAM",
+     "tier": "short"
+    },
+    {
+     "unit": "usa_harpoon_launcher_RGM84D",
+     "name": "Coastal anti-ship missile battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "usa_radar_tps-63",
+     "name": "Search radar",
+     "tier": "radar"
+    }
+   ],
+   "RoC": [
+    {
+     "unit": "usa_sam_site_pac-3_small",
+     "name": "Patriot PAC-3 MSE",
+     "tier": "hawk"
+    },
+    {
+     "unit": "roc_sam_mim72_late",
+     "name": "Chaparral",
+     "tier": "short"
+    },
+    {
+     "unit": "nato_sam_skyguard",
+     "name": "Skyguard",
+     "tier": "aa"
+    },
+    {
+     "unit": "roc_asc_hf3",
+     "name": "Hsiung Feng III battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "roc_asc_hf2",
+     "name": "Hsiung Feng II battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "usa_radar_tps-43",
+     "name": "Search radar",
+     "tier": "radar"
+    }
+   ],
+   "Australia": [
+    {
+     "unit": "adf_nasams_launcher",
+     "name": "NASAMS",
+     "tier": "long"
+    },
+    {
+     "unit": "usa_harpoon_launcher_RGM84D",
+     "name": "Coastal anti-ship missile battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "usa_radar_tps-63",
+     "name": "Search radar",
+     "tier": "radar"
+    }
+   ],
+   "Philippines": [
+    {
+     "unit": "nato_sam_skyguard",
+     "name": "Skyguard",
+     "tier": "aa"
+    },
+    {
+     "unit": "usa_harpoon_launcher_RGM84D",
+     "name": "Coastal anti-ship missile battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "usa_radar_tps-43",
+     "name": "Search radar",
+     "tier": "radar"
+    }
+   ],
+   "China": [
+    {
+     "unit": "pla_sam_site_hq-9_morden",
+     "name": "HQ-9B battalion",
+     "tier": "hawk"
+    },
+    {
+     "unit": "pla_sam_site_hq-16b",
+     "name": "HQ-16B battalion",
+     "tier": "long"
+    },
+    {
+     "unit": "pla_sam_site_hq-22a",
+     "name": "HQ-22A battalion",
+     "tier": "long"
+    },
+    {
+     "unit": "pla_sam_site_hq-11_small",
+     "name": "HQ-11",
+     "tier": "short"
+    },
+    {
+     "unit": "pla_sam_site_hq-7b_small",
+     "name": "HQ-7B",
+     "tier": "short"
+    },
+    {
+     "unit": "pla_yj-12_tel",
+     "name": "YJ-12B coastal battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "pla_yj-62_tel",
+     "name": "YJ-62 coastal battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "pla_ylc-18_radar",
+     "name": "YLC-18 radar",
+     "tier": "radar"
+    },
+    {
+     "unit": "pla_h-200a_radar",
+     "name": "H-200A radar",
+     "tier": "radar"
+    }
+   ],
+   "Soviet": [
+    {
+     "unit": "wp_sam_site_sa_21",
+     "name": "S-400",
+     "tier": "hawk"
+    },
+    {
+     "unit": "wp_sam_site_sa-17",
+     "name": "Buk-M2",
+     "tier": "long"
+    },
+    {
+     "unit": "wp_bal",
+     "name": "Bal coastal battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "wp_k300p_tel",
+     "name": "Bastion-P",
+     "tier": "antiship"
+    },
+    {
+     "unit": "wp_p-18_radar",
+     "name": "P-18 radar",
+     "tier": "radar"
+    }
+   ],
+   "North_Korea": [
+    {
+     "unit": "wp_sam_site_sa-5",
+     "name": "S-200",
+     "tier": "long"
+    },
+    {
+     "unit": "wp_sam_site_sa-3",
+     "name": "S-125",
+     "tier": "short"
+    },
+    {
+     "unit": "wp_sam_site_sa-2",
+     "name": "S-75",
+     "tier": "short"
+    },
+    {
+     "unit": "pla_hy-2_launcher",
+     "name": "HY-2 coastal battery",
+     "tier": "antiship"
+    },
+    {
+     "unit": "wp_p-18_radar",
+     "name": "P-18 radar",
+     "tier": "radar"
+    }
+   ]
+  }
+ },
+ "_ground": "2027 air defences and coastal batteries per nation: starting garrisons (airDefence = SAMs at each base, garrisons = batteries) and what the Defences tab sells. Stand-ins named where no mod has the real system.",
+ "unitImages": {
+  "usa_harpoon_launcher_RGM84D": "profile:eu_NSM_quad_launcher",
+  "fork_jp_12ssm_site": "profile:eu_NSM_quad_launcher",
+  "jp_12ssmht": "profile:eu_NSM_quad_launcher"
+ }
+}

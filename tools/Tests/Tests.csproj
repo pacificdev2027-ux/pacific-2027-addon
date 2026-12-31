@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline tests of the add-on's game-independent logic (missile data, interception). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>12.0</LangVersion>
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Staff\FuelRules.cs" />
+    <Compile Include="..\..\src\Staff\LetterScale.cs" />
+    <Compile Include="..\..\src\Staff\NewerMissiles.cs" Link="NewerMissiles.cs" />
+    <Compile Include="..\..\src\Missiles\MissileData.cs" Link="MissileData.cs" />
+    <Compile Include="..\..\src\Missiles\Interception.cs" Link="Interception.cs" />
+    <Compile Include="..\..\src\Intent\Places.cs" Link="Places.cs" />
+    <Compile Include="..\..\src\Intent\IntentParser.cs" Link="IntentParser.cs" />
+    <Compile Include="..\..\src\Battle\SonobuoyGeometry.cs" Link="SonobuoyGeometry.cs" />
+    <Compile Include="..\..\src\State\Model.cs" Link="Model.cs" />
+    <Compile Include="..\..\src\Battle\MissileSplit.cs" Link="MissileSplit.cs" />
+    <Compile Include="..\..\src\Battle\UnitShares.cs" Link="UnitShares.cs" />
+    <Compile Include="..\..\src\Opening\OpeningRules.cs" Link="OpeningRules.cs" />
+    <Compile Include="..\..\src\Battle\SureShot.cs" Link="SureShot.cs" />
+    <Compile Include="..\..\src\Map\FineTerrain.cs" Link="FineTerrain.cs" />
+    <Compile Include="..\..\src\Map\ShoreSites.cs" Link="ShoreSites.cs" />
+    <Compile Include="..\..\src\WarRoom\News.cs" Link="News.cs" />
+    <Compile Include="..\..\src\Battle\NoEscape.cs" Link="NoEscape.cs" />
+    <Compile Include="..\..\src\Battle\KeepAway.cs" Link="KeepAway.cs" />
+    <Compile Include="..\..\src\Battle\ThreatCourse.cs" Link="ThreatCourse.cs" />
+    <Compile Include="..\..\src\Battle\WaterAhead.cs" Link="WaterAhead.cs" />
+    <Compile Include="..\..\src\Map\Coast.cs" Link="Coast.cs" />
+    <Compile Include="..\..\src\Map\CoverageOutline.cs" Link="CoverageOutline.cs" />
+    <Reference Include="Newtonsoft.Json"><HintPath>$(ManagedDir)\Newtonsoft.Json.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
